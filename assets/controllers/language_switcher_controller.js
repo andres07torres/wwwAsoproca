@@ -47,9 +47,9 @@ export default class extends Controller {
             );
         }
 
-        this.element.querySelectorAll('[data-i18n-es][data-i18n-en]').forEach((el) => {
+        document.querySelectorAll('[data-i18n-es][data-i18n-en]').forEach((el) => {
             const text = isEn ? el.dataset.i18nEn : el.dataset.i18nEs;
-            const labelEl = el.querySelector('.site-navbar__cta-label');
+            const labelEl = el.querySelector('.site-navbar__cta-label, .hero-btn-label');
             if (labelEl) {
                 labelEl.textContent = text;
             } else {

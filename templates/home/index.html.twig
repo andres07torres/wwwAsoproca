@@ -1,7 +1,163 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}ASOPROCA | Asociación de Productores de Cacao de Arenillas{% endblock %}
+{% block title %}ASOPROCA | Asociación de Productores de Cacao de Arenillas
+{% endblock %}
 
 {% block body %}
-    <main></main>
+	<main>
+		<section class="hero-carousel" aria-roledescription="carousel" aria-label="Destacados de ASOPROCA" tabindex="0" data-controller="hero-carousel" data-hero-carousel-interval-value="5000" data-action="mouseenter->hero-carousel#pause mouseleave->hero-carousel#resume focusin->hero-carousel#pause focusout->hero-carousel#resume keydown->hero-carousel#handleKeydown touchstart->hero-carousel#handleTouchStart touchend->hero-carousel#handleTouchEnd">
+			<div
+				class="hero-carousel__slides">
+				{# Slide 1 #}
+				<article class="hero-carousel__slide active" data-hero-carousel-target="slide" aria-hidden="false">
+					<div class="hero-carousel__media">
+						<img src="{{ asset('images/hero-cacao.jpg') }}" alt="Mazorcas de cacao maduras en plantación de ASOPROCA" width="1200" height="1200" fetchpriority="high" decoding="async" class="hero-carousel__img">
+						<div class="hero-carousel__scrim" aria-hidden="true"></div>
+					</div>
+
+					<div class="hero-carousel__content">
+						<h1 class="hero-title">
+							<span data-i18n-es="Cultivando el" data-i18n-en="Cultivating the">Cultivando el</span>
+							<span class="hero-title__accent" data-i18n-es="futuro del cacao" data-i18n-en="future of premium">futuro del cacao</span>
+							<span data-i18n-es="premium mundial." data-i18n-en="global cocoa.">premium mundial.</span>
+						</h1>
+
+						<p class="hero-description" data-i18n-es="En la Asociación Asoproca unimos tradición, innovación y sostenibilidad para entregar granos seleccionados a los mercados más exigentes del mundo." data-i18n-en="At Asoproca Association we unite tradition, innovation, and sustainability to deliver selected cocoa beans to the world's most demanding markets.">
+							En la Asociación Asoproca unimos tradición, innovación y sostenibilidad para entregar granos seleccionados a los mercados más exigentes del mundo.
+						</p>
+
+						<div class="hero-actions">
+							<a href="#productos" class="btn hero-btn-primary" data-i18n-es="Explorar Catálogo" data-i18n-en="Explore Catalog">
+								<span class="hero-btn-label">Explorar Catálogo</span>
+								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"></line>
+									<polyline points="12 5 19 12 12 19"></polyline>
+								</svg>
+							</a>
+
+							<a href="#nosotros" class="btn hero-btn-outline" data-i18n-es="Nuestra Historia" data-i18n-en="Our Story">
+								<span class="hero-btn-label">Nuestra Historia</span>
+								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"></line>
+									<polyline points="12 5 19 12 12 19"></polyline>
+								</svg>
+							</a>
+						</div>
+
+						<p class="hero-tagline" data-i18n-es="Cacao Fino de Aroma · Arenillas, El Oro · Exportación Directa" data-i18n-en="Fine Aroma Cocoa · Arenillas, El Oro · Direct Export">
+							Cacao Fino de Aroma · Arenillas, El Oro · Exportación Directa
+						</p>
+					</div>
+				</article>
+
+				{# Slide 2 #}
+				<article class="hero-carousel__slide" data-hero-carousel-target="slide" aria-hidden="true">
+					<div class="hero-carousel__media">
+						<img src="{{ asset('images/hero-cacao.jpg') }}" alt="Proceso artesanal de fermentación y secado de cacao en Arenillas" width="1200" height="1200" decoding="async" style="object-position: right 25%;" class="hero-carousel__img">
+						<div class="hero-carousel__scrim" aria-hidden="true"></div>
+					</div>
+
+					<div class="hero-carousel__content">
+						<h2 class="hero-title">
+							<span data-i18n-es="Fermentación precisa y" data-i18n-en="Precision fermentation &">Fermentación precisa y</span>
+							<span class="hero-title__accent" data-i18n-es="secado natural" data-i18n-en="natural drying">secado natural</span>
+							<span data-i18n-es="de origen." data-i18n-en="from origin.">de origen.</span>
+						</h2>
+
+						<p class="hero-description" data-i18n-es="Cada lote pasa por un riguroso control de temperatura y humedad para desarrollar perfiles aromáticos únicos y trazabilidad completa." data-i18n-en="Every batch undergoes strict temperature and humidity control to develop unique aromatic profiles and full traceability.">
+							Cada lote pasa por un riguroso control de temperatura y humedad para desarrollar perfiles aromáticos únicos y trazabilidad completa.
+						</p>
+
+						<div class="hero-actions">
+							<a href="#proceso" class="btn hero-btn-primary" data-i18n-es="Ver Proceso" data-i18n-en="View Process">
+								<span class="hero-btn-label">Ver Proceso</span>
+								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"></line>
+									<polyline points="12 5 19 12 12 19"></polyline>
+								</svg>
+							</a>
+
+							<a href="#contacto" class="btn hero-btn-outline" data-i18n-es="Solicitar Muestra" data-i18n-en="Request Sample">
+								<span class="hero-btn-label">Solicitar Muestra</span>
+								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"></line>
+									<polyline points="12 5 19 12 12 19"></polyline>
+								</svg>
+							</a>
+						</div>
+
+						<p class="hero-tagline" data-i18n-es="Control de Calidad · Fermentación Artesanal · Trazabilidad por Lote" data-i18n-en="Quality Control · Artisanal Fermentation · Batch Traceability">
+							Control de Calidad · Fermentación Artesanal · Trazabilidad por Lote
+						</p>
+					</div>
+				</article>
+
+				{# Slide 3 #}
+				<article class="hero-carousel__slide" data-hero-carousel-target="slide" aria-hidden="true">
+					<div class="hero-carousel__media">
+						<img src="{{ asset('images/hero-productores.jpg') }}" alt="Productores cacaoteros de ASOPROCA cosechando en Arenillas" width="1200" height="800" decoding="async" class="hero-carousel__img">
+						<div class="hero-carousel__scrim" aria-hidden="true"></div>
+					</div>
+
+					<div class="hero-carousel__content">
+						<h2 class="hero-title">
+							<span data-i18n-es="Fortaleciendo a las" data-i18n-en="Empowering the">Fortaleciendo a las</span>
+							<span class="hero-title__accent" data-i18n-es="familias cacaoteras" data-i18n-en="cocoa farming families">familias cacaoteras</span>
+							<span data-i18n-es="de El Oro." data-i18n-en="of El Oro.">de El Oro.</span>
+						</h2>
+
+						<p class="hero-description" data-i18n-es="Impulsamos prácticas agrícolas responsables, precios justos y desarrollo comunitario en cada cosecha de nuestra asociación." data-i18n-en="We promote responsible farming practices, fair pricing, and community development across every harvest of our association.">
+							Impulsamos prácticas agrícolas responsables, precios justos y desarrollo comunitario en cada cosecha de nuestra asociación.
+						</p>
+
+						<div class="hero-actions">
+							<a href="#socios" class="btn hero-btn-primary" data-i18n-es="Conocer Socios" data-i18n-en="Meet Our Members">
+								<span class="hero-btn-label">Conocer Socios</span>
+								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"></line>
+									<polyline points="12 5 19 12 12 19"></polyline>
+								</svg>
+							</a>
+
+							<a href="#contacto" class="btn hero-btn-outline" data-i18n-es="Contáctanos" data-i18n-en="Contact Us">
+								<span class="hero-btn-label">Contáctanos</span>
+								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"></line>
+									<polyline points="12 5 19 12 12 19"></polyline>
+								</svg>
+							</a>
+						</div>
+
+						<p class="hero-tagline" data-i18n-es="Comercio Justo · Agroforestería Sostenible · Ecuador" data-i18n-en="Fair Trade · Sustainable Agroforestry · Ecuador">
+							Comercio Justo · Agroforestería Sostenible · Ecuador
+						</p>
+					</div>
+				</article>
+			</div>
+
+			<button type="button" class="hero-carousel__control hero-carousel__control--prev" aria-label="Diapositiva anterior" data-action="click->hero-carousel#prev">
+				<svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+					<polyline points="15 18 9 12 15 6"></polyline>
+				</svg>
+			</button>
+
+			<button type="button" class="hero-carousel__control hero-carousel__control--next" aria-label="Siguiente diapositiva" data-action="click->hero-carousel#next">
+				<svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+					<polyline points="9 18 15 12 9 6"></polyline>
+				</svg>
+			</button>
+
+			<ol class="hero-carousel__indicators">
+				<li>
+					<button type="button" class="hero-carousel__dot active" aria-label="Ir a diapositiva 1" aria-current="true" data-slide-index="0" data-hero-carousel-target="indicator" data-action="click->hero-carousel#select"></button>
+				</li>
+				<li>
+					<button type="button" class="hero-carousel__dot" aria-label="Ir a diapositiva 2" aria-current="false" data-slide-index="1" data-hero-carousel-target="indicator" data-action="click->hero-carousel#select"></button>
+				</li>
+				<li>
+					<button type="button" class="hero-carousel__dot" aria-label="Ir a diapositiva 3" aria-current="false" data-slide-index="2" data-hero-carousel-target="indicator" data-action="click->hero-carousel#select"></button>
+				</li>
+			</ol>
+		</section>
+	</main>
 {% endblock %}

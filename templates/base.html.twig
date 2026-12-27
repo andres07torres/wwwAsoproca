@@ -1,34 +1,37 @@
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>{% block title %}ASOPROCA - Asociación de Productores de Cacao de Arenillas{% endblock %}</title>
-        <link rel="icon" type="image/webp" sizes="16x16" href="{{ asset('images/logos/icono_escudo_16x16.webp') }}">
-        <link rel="icon" type="image/webp" sizes="32x32" href="{{ asset('images/logos/icono_escudo_32x32.webp') }}">
-        <link rel="icon" type="image/webp" sizes="48x48" href="{{ asset('images/logos/icono_escudo_48x48.webp') }}">
-        <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('images/logos/asoproca_180x180.webp') }}">
-        {% block stylesheets %}
-            <link rel="stylesheet" href="{{ asset('vendor/bootstrap/css/bootstrap.min.css') }}">
-            {{ vite_entry_link_tags('app') }}
-        {% endblock %}
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>
+			{% block title %}ASOPROCA - Asociación de Productores de Cacao de Arenillas
+			{% endblock %}
+		</title>
+		<link rel="icon" type="image/webp" sizes="16x16" href="{{ asset('images/logos/icono_escudo_16x16.webp') }}">
+		<link rel="icon" type="image/webp" sizes="32x32" href="{{ asset('images/logos/icono_escudo_32x32.webp') }}">
+		<link rel="icon" type="image/webp" sizes="48x48" href="{{ asset('images/logos/icono_escudo_48x48.webp') }}">
+		<link rel="apple-touch-icon" sizes="180x180" href="{{ asset('images/logos/asoproca_180x180.webp') }}">
+		{% block stylesheets %}
+			<link rel="stylesheet" href="{{ asset('vendor/bootstrap/css/bootstrap.min.css') }}">
+			{{ vite_entry_link_tags('app') }}
+		{% endblock %}
 
-        {% block javascripts %}
-            {# Descomentar junto con jQuery si se usan componentes JS de Bootstrap 4:
-            <script src="{{ asset('vendor/bootstrap/js/bootstrap.bundle.min.js') }}" defer></script>
-            #}
-            {{ vite_entry_script_tags('app') }}
-        {% endblock %}
+		{% block javascripts %}
+			{# Descomentar junto con jQuery si se usan componentes JS de Bootstrap 4:
+			             <script src="{{ asset('vendor/bootstrap/js/bootstrap.bundle.min.js') }}" defer></script>
+			#}
+			{{ vite_entry_script_tags('app') }}
+		{% endblock %}
 
-        {% set frankenphp_hot_reload = app.request.server.get('FRANKENPHP_HOT_RELOAD') %}
-        {% if frankenphp_hot_reload %}
-        <meta name="frankenphp-hot-reload:url" content="{{ frankenphp_hot_reload }}">
-        <script src="https://cdn.jsdelivr.net/npm/idiomorph"></script>
-        <script src="https://cdn.jsdelivr.net/npm/frankenphp-hot-reload/+esm" type="module"></script>
-        {% endif %}
-    </head>
-    <body>
-        {% include 'partials/navbar.html.twig' %}
-        {% block body %}{% endblock %}
-    </body>
+		{% set frankenphp_hot_reload = app.request.server.get('FRANKENPHP_HOT_RELOAD') %}
+		{% if frankenphp_hot_reload %}
+			<meta name="frankenphp-hot-reload:url" content="{{ frankenphp_hot_reload }}">
+		 <script src="https://cdn.jsdelivr.net/npm/idiomorph"></script>
+			 <script src="https://cdn.jsdelivr.net/npm/frankenphp-hot-reload/+esm" type="module"></script>
+		{% endif %}
+	</head>
+	<body>
+		{% include 'partials/navbar.html.twig' %}
+		{% block body %}{% endblock %}
+	</body>
 </html>

@@ -2,6 +2,7 @@ import { startStimulusApp, registerControllers } from 'vite-plugin-symfony/stimu
 import './controllers/csrf_protection_controller.js';
 import NavbarController from './controllers/navbar_controller.js';
 import LanguageSwitcherController from './controllers/language_switcher_controller.js';
+import HeroCarouselController from './controllers/hero_carousel_controller.js';
 
 const app = startStimulusApp();
 registerControllers(
@@ -13,3 +14,4 @@ registerControllers(
 );
 app.register('navbar', NavbarController);
 app.register('language-switcher', LanguageSwitcherController);
+app.register('hero-carousel', HeroCarouselController);
