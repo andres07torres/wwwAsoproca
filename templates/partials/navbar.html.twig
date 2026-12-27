@@ -30,7 +30,7 @@
 						<a href="{{ path('app_home') }}" class="nav-link site-navbar__link {{ app.request.attributes.get('_route') == 'app_home' ? 'active is-active' : '' }}" {% if app.request.attributes.get('_route') == 'app_home' %} aria-current="page" {% endif %} data-i18n-es="Inicio" data-i18n-en="Home" data-action="click->navbar#close">Inicio</a>
 					</li>
 					<li class="nav-item">
-						<a href="#nosotros" class="nav-link site-navbar__link" data-i18n-es="Nosotros" data-i18n-en="About" data-action="click->navbar#close">Nosotros</a>
+						<a href="{{ path('app_about') }}" class="nav-link site-navbar__link {{ app.request.attributes.get('_route') == 'app_about' ? 'active is-active' : '' }}" {% if app.request.attributes.get('_route') == 'app_about' %} aria-current="page" {% endif %} data-i18n-es="Nosotros" data-i18n-en="About" data-action="click->navbar#close">Nosotros</a>
 					</li>
 					<li class="nav-item">
 						<a href="#productos" class="nav-link site-navbar__link" data-i18n-es="Productos" data-i18n-en="Products" data-action="click->navbar#close">Productos</a>

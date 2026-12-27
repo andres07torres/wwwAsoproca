@@ -1,0 +1,29 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Nosotros | ASOPROCA - Asociación de Productores de Cacao de Arenillas
+{% endblock %}
+
+{% block body %}
+	<main>
+		<section class="about-hero" aria-labelledby="about-hero-heading">
+			<div class="about-hero__media" aria-hidden="true">
+				<img src="{{ asset('images/hero-productores.jpg') }}" alt="" width="1200" height="800" fetchpriority="high" decoding="async" class="about-hero__img">
+				<div class="about-hero__scrim"></div>
+			</div>
+
+			<div class="container-fluid px-3 px-xl-4 about-hero__container">
+				<div class="about-hero__body">
+					<span class="about-hero__eyebrow" data-i18n-es="Quiénes somos" data-i18n-en="Who we are">Quiénes somos</span>
+					<h1 id="about-hero-heading" class="about-hero__title">
+						<span data-i18n-es="Raíces firmes en Arenillas," data-i18n-en="Deep roots in Arenillas,">Raíces firmes en Arenillas,</span>
+						<span class="about-hero__accent" data-i18n-es="cacao con propósito." data-i18n-en="cocoa with purpose.">cacao con propósito.</span>
+					</h1>
+					<div class="section-rule" aria-hidden="true"></div>
+					<p class="about-hero__lead" data-i18n-es="Desde la provincia de El Oro, reunimos a familias productoras comprometidas con el cultivo sostenible del cacao fino de aroma, la trazabilidad transparente y el desarrollo justo de nuestra comunidad." data-i18n-en="From El Oro province, we bring together farming families committed to sustainable fine aroma cocoa cultivation, transparent traceability, and fair community development.">
+						Desde la provincia de El Oro, reunimos a familias productoras comprometidas con el cultivo sostenible del cacao fino de aroma, la trazabilidad transparente y el desarrollo justo de nuestra comunidad.
+					</p>
+				</div>
+			</div>
+		</section>
+	</main>
+{% endblock %}
