@@ -1,15 +1,22 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>{% block title %}Welcome!{% endblock %}</title>
-        <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 128 128%22><text y=%221.2em%22 font-size=%2296%22>⚫️</text><text y=%221.3em%22 x=%220.2em%22 font-size=%2276%22 fill=%22%23fff%22>sf</text></svg>">
+        <title>{% block title %}ASOPROCA - Asociación de Productores de Cacao de Arenillas{% endblock %}</title>
+        <link rel="icon" type="image/webp" sizes="16x16" href="{{ asset('images/logos/icono_escudo_16x16.webp') }}">
+        <link rel="icon" type="image/webp" sizes="32x32" href="{{ asset('images/logos/icono_escudo_32x32.webp') }}">
+        <link rel="icon" type="image/webp" sizes="48x48" href="{{ asset('images/logos/icono_escudo_48x48.webp') }}">
+        <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('images/logos/asoproca_180x180.webp') }}">
         {% block stylesheets %}
+            <link rel="stylesheet" href="{{ asset('vendor/bootstrap/css/bootstrap.min.css') }}">
             {{ vite_entry_link_tags('app') }}
         {% endblock %}
 
         {% block javascripts %}
+            {# Descomentar junto con jQuery si se usan componentes JS de Bootstrap 4:
+            <script src="{{ asset('vendor/bootstrap/js/bootstrap.bundle.min.js') }}" defer></script>
+            #}
             {{ vite_entry_script_tags('app') }}
         {% endblock %}
 
@@ -21,6 +28,7 @@
         {% endif %}
     </head>
     <body>
+        {% include 'partials/navbar.html.twig' %}
         {% block body %}{% endblock %}
     </body>
 </html>

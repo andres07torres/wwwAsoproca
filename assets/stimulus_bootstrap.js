@@ -1,5 +1,7 @@
 import { startStimulusApp, registerControllers } from 'vite-plugin-symfony/stimulus/helpers';
 import './controllers/csrf_protection_controller.js';
+import NavbarController from './controllers/navbar_controller.js';
+import LanguageSwitcherController from './controllers/language_switcher_controller.js';
 
 const app = startStimulusApp();
 registerControllers(
@@ -9,5 +11,5 @@ registerControllers(
         eager: true,
     }),
 );
-// register any custom, 3rd party controllers here
-// app.register('some_controller_name', SomeImportedController);
+app.register('navbar', NavbarController);
+app.register('language-switcher', LanguageSwitcherController);
