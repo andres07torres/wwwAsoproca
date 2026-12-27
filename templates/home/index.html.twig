@@ -159,5 +159,97 @@
 				</li>
 			</ol>
 		</section>
+
+		{# Stats Strip #}
+		<section class="stats-strip" aria-label="Indicadores de ASOPROCA">
+			<div class="container-fluid px-3 px-xl-4 stats-strip__container">
+				<div class="row">
+					<div class="col-6 col-md-3 stats-strip__item">
+						<span class="stats-strip__value">1,500+</span>
+						<span class="stats-strip__label" data-i18n-es="Productores" data-i18n-en="Producers">Productores</span>
+					</div>
+					<div class="col-6 col-md-3 stats-strip__item">
+						<span class="stats-strip__value">5,000+</span>
+						<span class="stats-strip__label" data-i18n-es="Hectáreas" data-i18n-en="Hectares">Hectáreas</span>
+					</div>
+					<div class="col-6 col-md-3 stats-strip__item">
+						<span class="stats-strip__value">12</span>
+						<span class="stats-strip__label" data-i18n-es="Cooperativas" data-i18n-en="Cooperatives">Cooperativas</span>
+					</div>
+					<div class="col-6 col-md-3 stats-strip__item">
+						<span class="stats-strip__value">100%</span>
+						<span class="stats-strip__label" data-i18n-es="Sostenible" data-i18n-en="Sustainable">Sostenible</span>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		{# About Section #}
+		<section id="nosotros" class="about-section" aria-labelledby="about-heading">
+			<div class="container-fluid px-3 px-xl-4 about-section__container">
+				<div class="row align-items-end mb-4 mb-lg-5">
+					<div class="col-lg-6 mb-3 mb-lg-0">
+						<span class="about-eyebrow" data-i18n-es="Nuestra historia" data-i18n-en="Our story">Nuestra historia</span>
+						<h2 id="about-heading" class="about-title">
+							<span data-i18n-es="Más que una asociación, una" data-i18n-en="More than an association, a">Más que una asociación, una</span>
+							<span class="about-title__accent" data-i18n-es="familia cacaotera." data-i18n-en="cocoa farming family.">familia cacaotera.</span>
+						</h2>
+					</div>
+
+					<div class="col-lg-6">
+						<p class="about-description" data-i18n-es="Asociación Asoproca nace con la visión de dignificar el trabajo del productor y posicionar el cacao ecuatoriano de Arenillas en los mercados más exigentes de Europa, Asia y América." data-i18n-en="Asoproca Association was born with the vision of dignifying the work of cocoa growers and positioning Ecuadorian cocoa from Arenillas in the most demanding markets of Europe, Asia, and the Americas.">
+							Asociación Asoproca nace con la visión de dignificar el trabajo del productor y posicionar el cacao ecuatoriano de Arenillas en los mercados más exigentes de Europa, Asia y América.
+						</p>
+
+						<div class="d-flex justify-content-center justify-content-lg-start">
+							<a href="#proceso" class="btn about-cta" data-i18n-es="Conocer más de nuestra labor" data-i18n-en="Learn more about our work">
+								<span class="hero-btn-label">Conocer más de nuestra labor</span>
+								<svg class="about-cta__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"></line>
+									<polyline points="12 5 19 12 12 19"></polyline>
+								</svg>
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="row align-items-stretch">
+					<div class="col-lg-7 mb-4 mb-lg-0">
+						<figure class="about-media mb-0">
+							<img src="{{ asset('images/hero-productores.jpg') }}" alt="Productores cacaoteros de ASOPROCA en plantación" width="1200" height="800" loading="lazy" decoding="async" class="about-media__img">
+							<figcaption class="about-media__caption" data-i18n-es="&ldquo;Nuestro compromiso es con la tierra y con las familias que hacen posible el mejor cacao del mundo.&rdquo;" data-i18n-en="&ldquo;Our commitment is to the land and to the families who make the world's finest cocoa possible.&rdquo;">&ldquo;Nuestro compromiso es con la tierra y con las familias que hacen posible el mejor cacao del mundo.&rdquo;</figcaption>
+						</figure>
+					</div>
+
+					<div class="col-lg-5">
+						<div class="about-pillars">
+							<article class="about-pillar">
+								<span class="about-pillar__num">01</span>
+								<div>
+									<h3 class="about-pillar__title" data-i18n-es="Comercio Justo" data-i18n-en="Fair Trade">Comercio Justo</h3>
+									<p class="about-pillar__desc" data-i18n-es="Garantizamos precios competitivos directamente al productor." data-i18n-en="We guarantee competitive prices directly to the producer.">Garantizamos precios competitivos directamente al productor.</p>
+								</div>
+							</article>
+
+							<article class="about-pillar">
+								<span class="about-pillar__num">02</span>
+								<div>
+									<h3 class="about-pillar__title" data-i18n-es="Trazabilidad Total" data-i18n-en="Full Traceability">Trazabilidad Total</h3>
+									<p class="about-pillar__desc" data-i18n-es="Seguimiento riguroso desde la parcela hasta el puerto de destino." data-i18n-en="Rigorous tracking from the farm plot to the port of destination.">Seguimiento riguroso desde la parcela hasta el puerto de destino.</p>
+								</div>
+							</article>
+
+							<article class="about-pillar">
+								<span class="about-pillar__num">03</span>
+								<div>
+									<h3 class="about-pillar__title" data-i18n-es="Origen Arenillas" data-i18n-en="Arenillas Origin">Origen Arenillas</h3>
+									<p class="about-pillar__desc" data-i18n-es="Cacao fino de aroma cultivado bajo sistemas agroforestales sostenibles." data-i18n-en="Fine aroma cocoa grown under sustainable agroforestry systems.">Cacao fino de aroma cultivado bajo sistemas agroforestales sostenibles.</p>
+								</div>
+							</article>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
 	</main>
 {% endblock %}
