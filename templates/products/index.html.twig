@@ -1,160 +1,528 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Productos | ASOPROCA - Asociación de Productores de Cacao de Arenillas
-{% endblock %}
+{% block title %}Productos | ASOPROCA - Asociación de Productores de Cacao de Arenillas{% endblock %}
 
 {% block body %}
-	<main>
-		<section class="hero-carousel" aria-roledescription="carousel" aria-label="Catálogo de productos de ASOPROCA" tabindex="0" data-controller="hero-carousel" data-hero-carousel-interval-value="5000" data-action="mouseenter->hero-carousel#pause mouseleave->hero-carousel#resume focusin->hero-carousel#pause focusout->hero-carousel#resume keydown->hero-carousel#handleKeydown touchstart->hero-carousel#handleTouchStart touchend->hero-carousel#handleTouchEnd">
-			<div
-				class="hero-carousel__slides">
-				{# Slide 1 #}
-				<article class="hero-carousel__slide active" data-hero-carousel-target="slide" aria-hidden="false">
-					<div class="hero-carousel__media">
-						<img src="{{ asset('images/hero-cacao.jpg') }}" alt="Cacao fino de aroma seleccionado de ASOPROCA" width="1200" height="1200" fetchpriority="high" decoding="async" class="hero-carousel__img">
-						<div class="hero-carousel__scrim" aria-hidden="true"></div>
-					</div>
+    <main>
+        <section
+            class="hero-carousel"
+            aria-roledescription="carousel"
+            aria-label="Catálogo de productos de ASOPROCA"
+            tabindex="0"
+            data-controller="hero-carousel"
+            data-hero-carousel-interval-value="5000"
+            data-action="mouseenter->hero-carousel#pause mouseleave->hero-carousel#resume focusin->hero-carousel#pause focusout->hero-carousel#resume keydown->hero-carousel#handleKeydown touchstart->hero-carousel#handleTouchStart touchend->hero-carousel#handleTouchEnd"
+        >
+            <div class="hero-carousel__slides">
+                {# Slide 1 #}
+                <article
+                    class="hero-carousel__slide active"
+                    data-hero-carousel-target="slide"
+                    aria-hidden="false"
+                >
+                    <div class="hero-carousel__media">
+                        <img
+                            src="{{ asset('images/hero-cacao.jpg') }}"
+                            alt="Granos de cacao fermentados de ASOPROCA en Arenillas"
+                            width="1200"
+                            height="1200"
+                            fetchpriority="high"
+                            decoding="async"
+                            class="hero-carousel__img"
+                        >
+                        <div class="hero-carousel__scrim" aria-hidden="true"></div>
+                    </div>
 
-					<div class="hero-carousel__content">
-						<h1 class="hero-title">
-							<span data-i18n-es="Cacao fino de aroma" data-i18n-en="Fine aroma cocoa">Cacao fino de aroma</span>
-							<span class="hero-title__accent" data-i18n-es="seleccionado de origen." data-i18n-en="selected at origin.">seleccionado de origen.</span>
-						</h1>
+                    <div class="hero-carousel__content">
+                        <h1 class="hero-title">
+                            <span data-i18n-es="Granos de cacao" data-i18n-en="Fermented cocoa">Granos de cacao</span>
+                            <span class="hero-title__accent" data-i18n-es="fermentados de origen." data-i18n-en="beans from origin.">fermentados de origen.</span>
+                        </h1>
 
-						<p class="hero-description" data-i18n-es="Granos fermentados y secados bajo estándares de exportación, con perfiles florales y frutales característicos de Arenillas." data-i18n-en="Fermented and dried beans meeting export standards, featuring the floral and fruity profiles typical of Arenillas.">
-							Granos fermentados y secados bajo estándares de exportación, con perfiles florales y frutales característicos de Arenillas.
-						</p>
+                        <p
+                            class="hero-description"
+                            data-i18n-es="El corazón de nuestra producción. Granos seleccionados manualmente con fermentación en madera de laurel y secado al sol para exportación."
+                            data-i18n-en="The heart of our production. Hand-selected beans fermented in laurel wood boxes and sun-dried for export."
+                        >
+                            El corazón de nuestra producción. Granos seleccionados manualmente con fermentación en madera de laurel y secado al sol para exportación.
+                        </p>
 
-						<div class="hero-actions">
-							<a href="#catalogo" class="btn hero-btn-primary" data-i18n-es="Ver Especificaciones" data-i18n-en="View Specifications">
-								<span class="hero-btn-label">Ver Especificaciones</span>
-								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-									<line x1="5" y1="12" x2="19" y2="12"></line>
-									<polyline points="12 5 19 12 12 19"></polyline>
-								</svg>
-							</a>
+                        <div class="hero-actions">
+                            <a href="#catalogo" class="btn hero-btn-primary" data-i18n-es="Ver Especificaciones" data-i18n-en="View Specifications">
+                                <span class="hero-btn-label">Ver Especificaciones</span>
+                                <svg class="hero-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
 
-							<a href="#contacto" class="btn hero-btn-outline" data-i18n-es="Solicitar Muestra" data-i18n-en="Request Sample">
-								<span class="hero-btn-label">Solicitar Muestra</span>
-								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-									<line x1="5" y1="12" x2="19" y2="12"></line>
-									<polyline points="12 5 19 12 12 19"></polyline>
-								</svg>
-							</a>
-						</div>
+                            <a href="#contacto" class="btn hero-btn-outline" data-i18n-es="Solicitar Muestra" data-i18n-en="Request Sample">
+                                <span class="hero-btn-label">Solicitar Muestra</span>
+                                <svg class="hero-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </div>
 
-						<p class="hero-tagline" data-i18n-es="Humedad 7% · Fermentación &gt; 80% · Cosecha El Oro" data-i18n-en="7% Moisture · &gt; 80% Fermentation · El Oro Harvest">
-							Humedad 7% · Fermentación &gt; 80% · Cosecha El Oro
-						</p>
-					</div>
-				</article>
+                        <p class="hero-tagline" data-i18n-es="Humedad &lt; 7% · Fermentación &gt; 75% · Origen Arenillas" data-i18n-en="Moisture &lt; 7% · Fermentation &gt; 75% · Arenillas Origin">
+                            Humedad &lt; 7% · Fermentación &gt; 75% · Origen Arenillas
+                        </p>
+                    </div>
+                </article>
 
-				{# Slide 2 #}
-				<article class="hero-carousel__slide" data-hero-carousel-target="slide" aria-hidden="true">
-					<div class="hero-carousel__media">
-						<img src="{{ asset('images/hero-productores.jpg') }}" alt="Microlotes especiales de cacao para chocolatería fina" width="1200" height="800" decoding="async" class="hero-carousel__img">
-						<div class="hero-carousel__scrim" aria-hidden="true"></div>
-					</div>
+                {# Slide 2 #}
+                <article
+                    class="hero-carousel__slide"
+                    data-hero-carousel-target="slide"
+                    aria-hidden="true"
+                >
+                    <div class="hero-carousel__media">
+                        <img
+                            src="{{ asset('images/hero-productores.jpg') }}"
+                            alt="Licor y manteca de cacao puro de ASOPROCA"
+                            width="1200"
+                            height="800"
+                            decoding="async"
+                            class="hero-carousel__img"
+                        >
+                        <div class="hero-carousel__scrim" aria-hidden="true"></div>
+                    </div>
 
-					<div class="hero-carousel__content">
-						<h2 class="hero-title">
-							<span data-i18n-es="Microlotes exclusivos para" data-i18n-en="Exclusive microlots for">Microlotes exclusivos para</span>
-							<span class="hero-title__accent" data-i18n-es="chocolatería fina." data-i18n-en="fine chocolate.">chocolatería fina.</span>
-						</h2>
+                    <div class="hero-carousel__content">
+                        <h2 class="hero-title">
+                            <span data-i18n-es="Licor y manteca de" data-i18n-en="Pure cocoa liquor">Licor y manteca de</span>
+                            <span class="hero-title__accent" data-i18n-es="cacao 100% puro." data-i18n-en="and natural butter.">cacao 100% puro.</span>
+                        </h2>
 
-						<p class="hero-description" data-i18n-es="Trazabilidad completa por finca y cosecha, diseñados para maestros chocolateros que buscan identidad sensorial única." data-i18n-en="Full traceability by farm and harvest, crafted for master chocolatiers seeking a unique sensory identity.">
-							Trazabilidad completa por finca y cosecha, diseñados para maestros chocolateros que buscan identidad sensorial única.
-						</p>
+                        <p
+                            class="hero-description"
+                            data-i18n-es="Derivados industriales obtenidos por molienda y prensado mecánico, conservando los aceites naturales y el perfil aromático ecuatoriano."
+                            data-i18n-en="Industrial derivatives obtained by fine grinding and mechanical pressing, preserving natural fats and the Ecuadorian aroma profile."
+                        >
+                            Derivados industriales obtenidos por molienda y prensado mecánico, conservando los aceites naturales y el perfil aromático ecuatoriano.
+                        </p>
 
-						<div class="hero-actions">
-							<a href="#catalogo" class="btn hero-btn-primary" data-i18n-es="Explorar Variedades" data-i18n-en="Explore Varieties">
-								<span class="hero-btn-label">Explorar Variedades</span>
-								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-									<line x1="5" y1="12" x2="19" y2="12"></line>
-									<polyline points="12 5 19 12 12 19"></polyline>
-								</svg>
-							</a>
+                        <div class="hero-actions">
+                            <a href="#catalogo" class="btn hero-btn-primary" data-i18n-es="Explorar Derivados" data-i18n-en="Explore Derivatives">
+                                <span class="hero-btn-label">Explorar Derivados</span>
+                                <svg class="hero-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
 
-							<a href="#contacto" class="btn hero-btn-outline" data-i18n-es="Fichas Técnicas" data-i18n-en="Technical Sheets">
-								<span class="hero-btn-label">Fichas Técnicas</span>
-								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-									<line x1="5" y1="12" x2="19" y2="12"></line>
-									<polyline points="12 5 19 12 12 19"></polyline>
-								</svg>
-							</a>
-						</div>
+                            <a href="#contacto" class="btn hero-btn-outline" data-i18n-es="Fichas Técnicas" data-i18n-en="Technical Sheets">
+                                <span class="hero-btn-label">Fichas Técnicas</span>
+                                <svg class="hero-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </div>
 
-						<p class="hero-tagline" data-i18n-es="Trazabilidad por Lote · Catación Sensorial · Comercio Justo" data-i18n-en="Batch Traceability · Sensory Cupping · Fair Trade">
-							Trazabilidad por Lote · Catación Sensorial · Comercio Justo
-						</p>
-					</div>
-				</article>
+                        <p class="hero-tagline" data-i18n-es="Pureza 100% · Grado Alimenticio · Cajas 25 kg" data-i18n-en="100% Purity · Food Grade · 25 kg Boxes">
+                            Pureza 100% · Grado Alimenticio · Cajas 25 kg
+                        </p>
+                    </div>
+                </article>
 
-				{# Slide 3 #}
-				<article class="hero-carousel__slide" data-hero-carousel-target="slide" aria-hidden="true">
-					<div class="hero-carousel__media">
-						<img src="{{ asset('images/hero-cacao.jpg') }}" alt="Exportación directa de cacao ASOPROCA en sacos" width="1200" height="1200" decoding="async" style="object-position: right 25%;" class="hero-carousel__img">
-						<div class="hero-carousel__scrim" aria-hidden="true"></div>
-					</div>
+                {# Slide 3 #}
+                <article
+                    class="hero-carousel__slide"
+                    data-hero-carousel-target="slide"
+                    aria-hidden="true"
+                >
+                    <div class="hero-carousel__media">
+                        <img
+                            src="{{ asset('images/hero-cacao.jpg') }}"
+                            alt="Nibs de cacao tostado y crujiente de Arenillas"
+                            width="1200"
+                            height="1200"
+                            decoding="async"
+                            style="object-position: right 25%;"
+                            class="hero-carousel__img"
+                        >
+                        <div class="hero-carousel__scrim" aria-hidden="true"></div>
+                    </div>
 
-					<div class="hero-carousel__content">
-						<h2 class="hero-title">
-							<span data-i18n-es="Logística segura del campo" data-i18n-en="Reliable logistics from farm">Logística segura del campo</span>
-							<span class="hero-title__accent" data-i18n-es="al puerto." data-i18n-en="to port.">al puerto.</span>
-						</h2>
+                    <div class="hero-carousel__content">
+                        <h2 class="hero-title">
+                            <span data-i18n-es="Nibs de cacao tostado" data-i18n-en="Roasted crunchy cocoa">Nibs de cacao tostado</span>
+                            <span class="hero-title__accent" data-i18n-es="y crujiente." data-i18n-en="nibs from origin.">y crujiente.</span>
+                        </h2>
 
-						<p class="hero-description" data-i18n-es="Sacos de yute o GrainPro con control fitosanitario y documentación completa para destinos en Europa, Asia y América." data-i18n-en="Jute or GrainPro bags with phytosanitary control and full export documentation for destinations across Europe, Asia, and the Americas.">
-							Sacos de yute o GrainPro con control fitosanitario y documentación completa para destinos en Europa, Asia y América.
-						</p>
+                        <p
+                            class="hero-description"
+                            data-i18n-es="Trozos de cacao descascarillado y tostado medio, ideales para chocolatería fina, repostería saludable y consumo directo."
+                            data-i18n-en="Dehulled and medium-roasted cocoa nibs, ideal for fine chocolate making, healthy baking, and direct consumption."
+                        >
+                            Trozos de cacao descascarillado y tostado medio, ideales para chocolatería fina, repostería saludable y consumo directo.
+                        </p>
 
-						<div class="hero-actions">
-							<a href="#contacto" class="btn hero-btn-primary" data-i18n-es="Cotizar Pedido" data-i18n-en="Request Quote">
-								<span class="hero-btn-label">Cotizar Pedido</span>
-								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-									<line x1="5" y1="12" x2="19" y2="12"></line>
-									<polyline points="12 5 19 12 12 19"></polyline>
-								</svg>
-							</a>
+                        <div class="hero-actions">
+                            <a href="#catalogo" class="btn hero-btn-primary" data-i18n-es="Ver Formatos" data-i18n-en="View Formats">
+                                <span class="hero-btn-label">Ver Formatos</span>
+                                <svg class="hero-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
 
-							<a href="{{ path('app_about') }}" class="btn hero-btn-outline" data-i18n-es="Nuestra Historia" data-i18n-en="Our Story">
-								<span class="hero-btn-label">Nuestra Historia</span>
-								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-									<line x1="5" y1="12" x2="19" y2="12"></line>
-									<polyline points="12 5 19 12 12 19"></polyline>
-								</svg>
-							</a>
-						</div>
+                            <a href="#contacto" class="btn hero-btn-outline" data-i18n-es="Cotizar Pedido" data-i18n-en="Request Quote">
+                                <span class="hero-btn-label">Cotizar Pedido</span>
+                                <svg class="hero-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </div>
 
-						<p class="hero-tagline" data-i18n-es="Sacos 50 kg / 69 kg · Exportación Directa · Ecuador" data-i18n-en="50 kg / 69 kg Bags · Direct Export · Ecuador">
-							Sacos 50 kg / 69 kg · Exportación Directa · Ecuador
-						</p>
-					</div>
-				</article>
-			</div>
+                        <p class="hero-tagline" data-i18n-es="Sin Cáscara · Tostado Medio · Bolsas 5 kg / 25 kg" data-i18n-en="Shell-Free · Medium Roast · 5 kg / 25 kg Bags">
+                            Sin Cáscara · Tostado Medio · Bolsas 5 kg / 25 kg
+                        </p>
+                    </div>
+                </article>
+            </div>
 
-			<button type="button" class="hero-carousel__control hero-carousel__control--prev" aria-label="Diapositiva anterior" data-action="click->hero-carousel#prev">
-				<svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-					<polyline points="15 18 9 12 15 6"></polyline>
-				</svg>
-			</button>
+            <button
+                type="button"
+                class="hero-carousel__control hero-carousel__control--prev"
+                aria-label="Diapositiva anterior"
+                data-action="click->hero-carousel#prev"
+            >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
 
-			<button type="button" class="hero-carousel__control hero-carousel__control--next" aria-label="Siguiente diapositiva" data-action="click->hero-carousel#next">
-				<svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-					<polyline points="9 18 15 12 9 6"></polyline>
-				</svg>
-			</button>
+            <button
+                type="button"
+                class="hero-carousel__control hero-carousel__control--next"
+                aria-label="Siguiente diapositiva"
+                data-action="click->hero-carousel#next"
+            >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
 
-			<ol class="hero-carousel__indicators">
-				<li>
-					<button type="button" class="hero-carousel__dot active" aria-label="Ir a diapositiva 1" aria-current="true" data-slide-index="0" data-hero-carousel-target="indicator" data-action="click->hero-carousel#select"></button>
-				</li>
-				<li>
-					<button type="button" class="hero-carousel__dot" aria-label="Ir a diapositiva 2" aria-current="false" data-slide-index="1" data-hero-carousel-target="indicator" data-action="click->hero-carousel#select"></button>
-				</li>
-				<li>
-					<button type="button" class="hero-carousel__dot" aria-label="Ir a diapositiva 3" aria-current="false" data-slide-index="2" data-hero-carousel-target="indicator" data-action="click->hero-carousel#select"></button>
-				</li>
-			</ol>
-		</section>
-	</main>
+            <ol class="hero-carousel__indicators">
+                <li>
+                    <button
+                        type="button"
+                        class="hero-carousel__dot active"
+                        aria-label="Ir a diapositiva 1"
+                        aria-current="true"
+                        data-slide-index="0"
+                        data-hero-carousel-target="indicator"
+                        data-action="click->hero-carousel#select"
+                    ></button>
+                </li>
+                <li>
+                    <button
+                        type="button"
+                        class="hero-carousel__dot"
+                        aria-label="Ir a diapositiva 2"
+                        aria-current="false"
+                        data-slide-index="1"
+                        data-hero-carousel-target="indicator"
+                        data-action="click->hero-carousel#select"
+                    ></button>
+                </li>
+                <li>
+                    <button
+                        type="button"
+                        class="hero-carousel__dot"
+                        aria-label="Ir a diapositiva 3"
+                        aria-current="false"
+                        data-slide-index="2"
+                        data-hero-carousel-target="indicator"
+                        data-action="click->hero-carousel#select"
+                    ></button>
+                </li>
+            </ol>
+        </section>
+
+        {# Interactive Product Explorer #}
+        <section id="catalogo" class="products-explorer" aria-labelledby="explorer-heading" data-controller="product-filter">
+            <div class="container-fluid px-3 px-xl-4 products-explorer__container">
+                <div class="row align-items-end mb-4 mb-lg-5">
+                    <div class="col-lg-7 mb-3 mb-lg-0">
+                        <span class="about-story__eyebrow" data-i18n-es="Líneas de exportación" data-i18n-en="Export lines">Líneas de exportación</span>
+                        <h2 id="explorer-heading" class="about-story__title">
+                            <span data-i18n-es="Nuestros productos" data-i18n-en="Our origin">Nuestros productos</span>
+                            <span class="about-story__accent" data-i18n-es="de origen." data-i18n-en="products.">de origen.</span>
+                        </h2>
+                        <div class="section-rule" aria-hidden="true"></div>
+                    </div>
+                    <div class="col-lg-5">
+                        <p class="products-explorer__lead" data-i18n-es="Selecciona cada línea para revisar su ficha técnica, notas sensoriales y formato de empaque para exportación." data-i18n-en="Select each line to review its technical sheet, sensory notes, and export packaging format.">
+                            Selecciona cada línea para revisar su ficha técnica, notas sensoriales y formato de empaque para exportación.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row align-items-stretch">
+                    <div class="col-lg-4 mb-4 mb-lg-0">
+                        <div class="products-tabs" role="tablist" aria-label="Líneas de producto">
+                            <button
+                                type="button"
+                                class="products-tab is-active"
+                                role="tab"
+                                aria-selected="true"
+                                data-product="beans"
+                                data-product-filter-target="tab"
+                                data-action="click->product-filter#select"
+                            >
+                                <span class="products-tab__num">01</span>
+                                <span class="products-tab__text">
+                                    <span class="products-tab__title" data-i18n-es="Grano Fermentado" data-i18n-en="Fermented Cocoa Beans">Grano Fermentado</span>
+                                    <span class="products-tab__sub" data-i18n-es="Cacao en grano seco de origen" data-i18n-en="Dried origin cocoa beans">Cacao en grano seco de origen</span>
+                                </span>
+                            </button>
+
+                            <button
+                                type="button"
+                                class="products-tab"
+                                role="tab"
+                                aria-selected="false"
+                                data-product="liquor"
+                                data-product-filter-target="tab"
+                                data-action="click->product-filter#select"
+                            >
+                                <span class="products-tab__num">02</span>
+                                <span class="products-tab__text">
+                                    <span class="products-tab__title" data-i18n-es="Licor de Cacao" data-i18n-en="Cocoa Liquor">Licor de Cacao</span>
+                                    <span class="products-tab__sub" data-i18n-es="Pasta fluida 100% pura" data-i18n-en="100% pure fluid cocoa mass">Pasta fluida 100% pura</span>
+                                </span>
+                            </button>
+
+                            <button
+                                type="button"
+                                class="products-tab"
+                                role="tab"
+                                aria-selected="false"
+                                data-product="butter"
+                                data-product-filter-target="tab"
+                                data-action="click->product-filter#select"
+                            >
+                                <span class="products-tab__num">03</span>
+                                <span class="products-tab__text">
+                                    <span class="products-tab__title" data-i18n-es="Manteca de Cacao" data-i18n-en="Cocoa Butter">Manteca de Cacao</span>
+                                    <span class="products-tab__sub" data-i18n-es="Prensado mecánico natural" data-i18n-en="Natural mechanical pressing">Prensado mecánico natural</span>
+                                </span>
+                            </button>
+
+                            <button
+                                type="button"
+                                class="products-tab"
+                                role="tab"
+                                aria-selected="false"
+                                data-product="nibs"
+                                data-product-filter-target="tab"
+                                data-action="click->product-filter#select"
+                            >
+                                <span class="products-tab__num">04</span>
+                                <span class="products-tab__text">
+                                    <span class="products-tab__title" data-i18n-es="Nibs de Cacao" data-i18n-en="Cocoa Nibs">Nibs de Cacao</span>
+                                    <span class="products-tab__sub" data-i18n-es="Grano tostado y descascarillado" data-i18n-en="Roasted &amp; dehulled nibs">Grano tostado y descascarillado</span>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-8">
+                        {# Panel 1: Grano Fermentado #}
+                        <article class="product-detail" role="tabpanel" data-product="beans" data-product-filter-target="panel" aria-hidden="false">
+                            <div class="row no-gutters">
+                                <div class="col-md-5">
+                                    <div class="product-detail__media">
+                                        <img src="{{ asset('images/hero-cacao.jpg') }}" alt="Grano de cacao fermentado de ASOPROCA" width="1200" height="1200" loading="lazy" decoding="async" class="product-detail__img">
+                                    </div>
+                                </div>
+                                <div class="col-md-7">
+                                    <div class="product-detail__content">
+                                        <span class="product-detail__tag" data-i18n-es="Origen Arenillas" data-i18n-en="Arenillas Origin">Origen Arenillas</span>
+                                        <h3 class="product-detail__title" data-i18n-es="Grano Fermentado" data-i18n-en="Fermented Cocoa Beans">Grano Fermentado</h3>
+                                        <p class="product-detail__desc" data-i18n-es="Nuestro producto insignia, fermentado en cajones de madera de laurel y secado al sol en marquesinas para desarrollar notas aromáticas finas." data-i18n-en="Our flagship product, fermented in laurel wood boxes and sun-dried on raised decks to develop fine aromatic notes.">
+                                            Nuestro producto insignia, fermentado en cajones de madera de laurel y secado al sol en marquesinas para desarrollar notas aromáticas finas.
+                                        </p>
+
+                                        <ul class="product-detail__specs">
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Humedad máxima" data-i18n-en="Max moisture">Humedad máxima</span>
+                                                <span class="product-detail__spec-val">&lt; 7%</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Fermentación" data-i18n-en="Fermentation">Fermentación</span>
+                                                <span class="product-detail__spec-val">&gt; 75%</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Peso promedio" data-i18n-en="Bean weight">Peso promedio</span>
+                                                <span class="product-detail__spec-val">&gt; 1.0 g / grano</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Perfil sensorial" data-i18n-en="Sensory profile">Perfil sensorial</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Floral · Frutal · Nuez" data-i18n-en="Floral · Fruity · Nutty">Floral · Frutal · Nuez</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Empaque estándar" data-i18n-en="Standard packaging">Empaque estándar</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Sacos yute / GrainPro 50–69 kg" data-i18n-en="Jute / GrainPro 50–69 kg bags">Sacos yute / GrainPro 50–69 kg</span>
+                                            </li>
+                                        </ul>
+
+                                        <div class="product-detail__actions">
+                                            <a href="#contacto" class="btn product-detail__btn-primary" data-i18n-es="Solicitar Muestra" data-i18n-en="Request Sample">Solicitar Muestra</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        {# Panel 2: Licor de Cacao #}
+                        <article class="product-detail d-none" role="tabpanel" data-product="liquor" data-product-filter-target="panel" aria-hidden="true">
+                            <div class="row no-gutters">
+                                <div class="col-md-5">
+                                    <div class="product-detail__media">
+                                        <img src="{{ asset('images/hero-productores.jpg') }}" alt="Licor de cacao 100% puro de ASOPROCA" width="1200" height="800" loading="lazy" decoding="async" class="product-detail__img">
+                                    </div>
+                                </div>
+                                <div class="col-md-7">
+                                    <div class="product-detail__content">
+                                        <span class="product-detail__tag" data-i18n-es="Pureza 100%" data-i18n-en="100% Purity">Pureza 100%</span>
+                                        <h3 class="product-detail__title" data-i18n-es="Licor de Cacao" data-i18n-en="Cocoa Liquor">Licor de Cacao</h3>
+                                        <p class="product-detail__desc" data-i18n-es="Pasta fluida de cacao obtenida por molienda fina de granos tostados, ideal para coberturas y chocolates artesanales bean-to-bar." data-i18n-en="Fluid cocoa mass obtained by fine grinding of roasted beans, ideal for couverture and bean-to-bar craft chocolate.">
+                                            Pasta fluida de cacao obtenida por molienda fina de granos tostados, ideal para coberturas y chocolates artesanales bean-to-bar.
+                                        </p>
+
+                                        <ul class="product-detail__specs">
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Pureza" data-i18n-en="Purity">Pureza</span>
+                                                <span class="product-detail__spec-val">100% Cacao</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Proceso" data-i18n-en="Process">Proceso</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Molienda fina · Micro-filtrado" data-i18n-en="Fine grinding · Micro-filtered">Molienda fina · Micro-filtrado</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Materia grasa" data-i18n-en="Fat content">Materia grasa</span>
+                                                <span class="product-detail__spec-val">52–54%</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Perfil sensorial" data-i18n-en="Sensory profile">Perfil sensorial</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Intenso · Caramelo · Tostado" data-i18n-en="Intense · Caramel · Roasted">Intenso · Caramelo · Tostado</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Empaque estándar" data-i18n-en="Standard packaging">Empaque estándar</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Cajas 25 kg (bloques / gotas)" data-i18n-en="25 kg boxes (blocks / drops)">Cajas 25 kg (bloques / gotas)</span>
+                                            </li>
+                                        </ul>
+
+                                        <div class="product-detail__actions">
+                                            <a href="#contacto" class="btn product-detail__btn-primary" data-i18n-es="Solicitar Muestra" data-i18n-en="Request Sample">Solicitar Muestra</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        {# Panel 3: Manteca de Cacao #}
+                        <article class="product-detail d-none" role="tabpanel" data-product="butter" data-product-filter-target="panel" aria-hidden="true">
+                            <div class="row no-gutters">
+                                <div class="col-md-5">
+                                    <div class="product-detail__media">
+                                        <img src="{{ asset('images/hero-cacao.jpg') }}" alt="Manteca de cacao prensada mecánicamente" width="1200" height="1200" loading="lazy" decoding="async" style="object-position: left 60%;" class="product-detail__img">
+                                    </div>
+                                </div>
+                                <div class="col-md-7">
+                                    <div class="product-detail__content">
+                                        <span class="product-detail__tag" data-i18n-es="Grado alimenticio" data-i18n-en="Food grade">Grado alimenticio</span>
+                                        <h3 class="product-detail__title" data-i18n-es="Manteca de Cacao" data-i18n-en="Cocoa Butter">Manteca de Cacao</h3>
+                                        <p class="product-detail__desc" data-i18n-es="Grasa vegetal extraída mecánicamente de granos seleccionados, disponible en versión natural o desodorizada para chocolatería y cosmética." data-i18n-en="Vegetable fat mechanically pressed from selected beans, available in natural or deodorized versions for chocolate and cosmetics.">
+                                            Grasa vegetal extraída mecánicamente de granos seleccionados, disponible en versión natural o desodorizada para chocolatería y cosmética.
+                                        </p>
+
+                                        <ul class="product-detail__specs">
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Estándar" data-i18n-en="Standard">Estándar</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Grado Alimenticio" data-i18n-en="Food Grade">Grado Alimenticio</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Color" data-i18n-en="Color">Color</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Marfil natural" data-i18n-en="Natural ivory">Marfil natural</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Extracción" data-i18n-en="Extraction">Extracción</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Prensado mecánico" data-i18n-en="Mechanical pressing">Prensado mecánico</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Perfil" data-i18n-en="Profile">Perfil</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Sedosa · Ligera · Aroma Puro" data-i18n-en="Silky · Light · Pure Aroma">Sedosa · Ligera · Aroma Puro</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Empaque estándar" data-i18n-en="Standard packaging">Empaque estándar</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Cajas 25 kg con bolsa interior" data-i18n-en="25 kg lined boxes">Cajas 25 kg con bolsa interior</span>
+                                            </li>
+                                        </ul>
+
+                                        <div class="product-detail__actions">
+                                            <a href="#contacto" class="btn product-detail__btn-primary" data-i18n-es="Solicitar Muestra" data-i18n-en="Request Sample">Solicitar Muestra</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        {# Panel 4: Nibs de Cacao #}
+                        <article class="product-detail d-none" role="tabpanel" data-product="nibs" data-product-filter-target="panel" aria-hidden="true">
+                            <div class="row no-gutters">
+                                <div class="col-md-5">
+                                    <div class="product-detail__media">
+                                        <img src="{{ asset('images/hero-productores.jpg') }}" alt="Nibs de cacao tostado y crujiente" width="1200" height="800" loading="lazy" decoding="async" style="object-position: right 40%;" class="product-detail__img">
+                                    </div>
+                                </div>
+                                <div class="col-md-7">
+                                    <div class="product-detail__content">
+                                        <span class="product-detail__tag" data-i18n-es="Tostado medio" data-i18n-en="Medium roast">Tostado medio</span>
+                                        <h3 class="product-detail__title" data-i18n-es="Nibs de Cacao" data-i18n-en="Cocoa Nibs">Nibs de Cacao</h3>
+                                        <p class="product-detail__desc" data-i18n-es="Corazón del grano descascarillado, tostado y triturado con precisión, conservando antioxidantes naturales y textura crujiente." data-i18n-en="Dehulled, precision-roasted, and crushed cocoa bean nibs, preserving natural antioxidants and a crisp texture.">
+                                            Corazón del grano descascarillado, tostado y triturado con precisión, conservando antioxidantes naturales y textura crujiente.
+                                        </p>
+
+                                        <ul class="product-detail__specs">
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Limpieza" data-i18n-en="Purity">Limpieza</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Sin cáscara" data-i18n-en="Shell-free">Sin cáscara</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Tueste" data-i18n-en="Roast">Tueste</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Tostado medio" data-i18n-en="Medium roast">Tostado medio</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Textura" data-i18n-en="Texture">Textura</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Crujiente natural" data-i18n-en="Natural crunch">Crujiente natural</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Atributos" data-i18n-en="Attributes">Atributos</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Energía · Cacao Puro · Antioxidantes" data-i18n-en="Energy · Pure Cocoa · Antioxidants">Energía · Cacao Puro · Antioxidantes</span>
+                                            </li>
+                                            <li>
+                                                <span class="product-detail__spec-key" data-i18n-es="Empaque estándar" data-i18n-en="Standard packaging">Empaque estándar</span>
+                                                <span class="product-detail__spec-val" data-i18n-es="Bolsas 5 kg / Sacos 25 kg" data-i18n-en="5 kg pouches / 25 kg bags">Bolsas 5 kg / Sacos 25 kg</span>
+                                            </li>
+                                        </ul>
+
+                                        <div class="product-detail__actions">
+                                            <a href="#contacto" class="btn product-detail__btn-primary" data-i18n-es="Solicitar Muestra" data-i18n-en="Request Sample">Solicitar Muestra</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 {% endblock %}
