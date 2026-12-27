@@ -1,0 +1,160 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Productos | ASOPROCA - Asociación de Productores de Cacao de Arenillas
+{% endblock %}
+
+{% block body %}
+	<main>
+		<section class="hero-carousel" aria-roledescription="carousel" aria-label="Catálogo de productos de ASOPROCA" tabindex="0" data-controller="hero-carousel" data-hero-carousel-interval-value="5000" data-action="mouseenter->hero-carousel#pause mouseleave->hero-carousel#resume focusin->hero-carousel#pause focusout->hero-carousel#resume keydown->hero-carousel#handleKeydown touchstart->hero-carousel#handleTouchStart touchend->hero-carousel#handleTouchEnd">
+			<div
+				class="hero-carousel__slides">
+				{# Slide 1 #}
+				<article class="hero-carousel__slide active" data-hero-carousel-target="slide" aria-hidden="false">
+					<div class="hero-carousel__media">
+						<img src="{{ asset('images/hero-cacao.jpg') }}" alt="Cacao fino de aroma seleccionado de ASOPROCA" width="1200" height="1200" fetchpriority="high" decoding="async" class="hero-carousel__img">
+						<div class="hero-carousel__scrim" aria-hidden="true"></div>
+					</div>
+
+					<div class="hero-carousel__content">
+						<h1 class="hero-title">
+							<span data-i18n-es="Cacao fino de aroma" data-i18n-en="Fine aroma cocoa">Cacao fino de aroma</span>
+							<span class="hero-title__accent" data-i18n-es="seleccionado de origen." data-i18n-en="selected at origin.">seleccionado de origen.</span>
+						</h1>
+
+						<p class="hero-description" data-i18n-es="Granos fermentados y secados bajo estándares de exportación, con perfiles florales y frutales característicos de Arenillas." data-i18n-en="Fermented and dried beans meeting export standards, featuring the floral and fruity profiles typical of Arenillas.">
+							Granos fermentados y secados bajo estándares de exportación, con perfiles florales y frutales característicos de Arenillas.
+						</p>
+
+						<div class="hero-actions">
+							<a href="#catalogo" class="btn hero-btn-primary" data-i18n-es="Ver Especificaciones" data-i18n-en="View Specifications">
+								<span class="hero-btn-label">Ver Especificaciones</span>
+								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"></line>
+									<polyline points="12 5 19 12 12 19"></polyline>
+								</svg>
+							</a>
+
+							<a href="#contacto" class="btn hero-btn-outline" data-i18n-es="Solicitar Muestra" data-i18n-en="Request Sample">
+								<span class="hero-btn-label">Solicitar Muestra</span>
+								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"></line>
+									<polyline points="12 5 19 12 12 19"></polyline>
+								</svg>
+							</a>
+						</div>
+
+						<p class="hero-tagline" data-i18n-es="Humedad 7% · Fermentación &gt; 80% · Cosecha El Oro" data-i18n-en="7% Moisture · &gt; 80% Fermentation · El Oro Harvest">
+							Humedad 7% · Fermentación &gt; 80% · Cosecha El Oro
+						</p>
+					</div>
+				</article>
+
+				{# Slide 2 #}
+				<article class="hero-carousel__slide" data-hero-carousel-target="slide" aria-hidden="true">
+					<div class="hero-carousel__media">
+						<img src="{{ asset('images/hero-productores.jpg') }}" alt="Microlotes especiales de cacao para chocolatería fina" width="1200" height="800" decoding="async" class="hero-carousel__img">
+						<div class="hero-carousel__scrim" aria-hidden="true"></div>
+					</div>
+
+					<div class="hero-carousel__content">
+						<h2 class="hero-title">
+							<span data-i18n-es="Microlotes exclusivos para" data-i18n-en="Exclusive microlots for">Microlotes exclusivos para</span>
+							<span class="hero-title__accent" data-i18n-es="chocolatería fina." data-i18n-en="fine chocolate.">chocolatería fina.</span>
+						</h2>
+
+						<p class="hero-description" data-i18n-es="Trazabilidad completa por finca y cosecha, diseñados para maestros chocolateros que buscan identidad sensorial única." data-i18n-en="Full traceability by farm and harvest, crafted for master chocolatiers seeking a unique sensory identity.">
+							Trazabilidad completa por finca y cosecha, diseñados para maestros chocolateros que buscan identidad sensorial única.
+						</p>
+
+						<div class="hero-actions">
+							<a href="#catalogo" class="btn hero-btn-primary" data-i18n-es="Explorar Variedades" data-i18n-en="Explore Varieties">
+								<span class="hero-btn-label">Explorar Variedades</span>
+								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"></line>
+									<polyline points="12 5 19 12 12 19"></polyline>
+								</svg>
+							</a>
+
+							<a href="#contacto" class="btn hero-btn-outline" data-i18n-es="Fichas Técnicas" data-i18n-en="Technical Sheets">
+								<span class="hero-btn-label">Fichas Técnicas</span>
+								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"></line>
+									<polyline points="12 5 19 12 12 19"></polyline>
+								</svg>
+							</a>
+						</div>
+
+						<p class="hero-tagline" data-i18n-es="Trazabilidad por Lote · Catación Sensorial · Comercio Justo" data-i18n-en="Batch Traceability · Sensory Cupping · Fair Trade">
+							Trazabilidad por Lote · Catación Sensorial · Comercio Justo
+						</p>
+					</div>
+				</article>
+
+				{# Slide 3 #}
+				<article class="hero-carousel__slide" data-hero-carousel-target="slide" aria-hidden="true">
+					<div class="hero-carousel__media">
+						<img src="{{ asset('images/hero-cacao.jpg') }}" alt="Exportación directa de cacao ASOPROCA en sacos" width="1200" height="1200" decoding="async" style="object-position: right 25%;" class="hero-carousel__img">
+						<div class="hero-carousel__scrim" aria-hidden="true"></div>
+					</div>
+
+					<div class="hero-carousel__content">
+						<h2 class="hero-title">
+							<span data-i18n-es="Logística segura del campo" data-i18n-en="Reliable logistics from farm">Logística segura del campo</span>
+							<span class="hero-title__accent" data-i18n-es="al puerto." data-i18n-en="to port.">al puerto.</span>
+						</h2>
+
+						<p class="hero-description" data-i18n-es="Sacos de yute o GrainPro con control fitosanitario y documentación completa para destinos en Europa, Asia y América." data-i18n-en="Jute or GrainPro bags with phytosanitary control and full export documentation for destinations across Europe, Asia, and the Americas.">
+							Sacos de yute o GrainPro con control fitosanitario y documentación completa para destinos en Europa, Asia y América.
+						</p>
+
+						<div class="hero-actions">
+							<a href="#contacto" class="btn hero-btn-primary" data-i18n-es="Cotizar Pedido" data-i18n-en="Request Quote">
+								<span class="hero-btn-label">Cotizar Pedido</span>
+								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"></line>
+									<polyline points="12 5 19 12 12 19"></polyline>
+								</svg>
+							</a>
+
+							<a href="{{ path('app_about') }}" class="btn hero-btn-outline" data-i18n-es="Nuestra Historia" data-i18n-en="Our Story">
+								<span class="hero-btn-label">Nuestra Historia</span>
+								<svg class="hero-btn__icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"></line>
+									<polyline points="12 5 19 12 12 19"></polyline>
+								</svg>
+							</a>
+						</div>
+
+						<p class="hero-tagline" data-i18n-es="Sacos 50 kg / 69 kg · Exportación Directa · Ecuador" data-i18n-en="50 kg / 69 kg Bags · Direct Export · Ecuador">
+							Sacos 50 kg / 69 kg · Exportación Directa · Ecuador
+						</p>
+					</div>
+				</article>
+			</div>
+
+			<button type="button" class="hero-carousel__control hero-carousel__control--prev" aria-label="Diapositiva anterior" data-action="click->hero-carousel#prev">
+				<svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+					<polyline points="15 18 9 12 15 6"></polyline>
+				</svg>
+			</button>
+
+			<button type="button" class="hero-carousel__control hero-carousel__control--next" aria-label="Siguiente diapositiva" data-action="click->hero-carousel#next">
+				<svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+					<polyline points="9 18 15 12 9 6"></polyline>
+				</svg>
+			</button>
+
+			<ol class="hero-carousel__indicators">
+				<li>
+					<button type="button" class="hero-carousel__dot active" aria-label="Ir a diapositiva 1" aria-current="true" data-slide-index="0" data-hero-carousel-target="indicator" data-action="click->hero-carousel#select"></button>
+				</li>
+				<li>
+					<button type="button" class="hero-carousel__dot" aria-label="Ir a diapositiva 2" aria-current="false" data-slide-index="1" data-hero-carousel-target="indicator" data-action="click->hero-carousel#select"></button>
+				</li>
+				<li>
+					<button type="button" class="hero-carousel__dot" aria-label="Ir a diapositiva 3" aria-current="false" data-slide-index="2" data-hero-carousel-target="indicator" data-action="click->hero-carousel#select"></button>
+				</li>
+			</ol>
+		</section>
+	</main>
+{% endblock %}
