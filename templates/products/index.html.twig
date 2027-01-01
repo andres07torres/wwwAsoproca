@@ -1,13 +1,13 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Productos | ASOPROCA - Asociación de Productores de Cacao de Arenillas{% endblock %}
+{% block title %}Pasta de Cacao | ASOPROCA - Asociación de Productores de Cacao de Arenillas{% endblock %}
 
 {% block body %}
     <main>
         <section
             class="hero-carousel"
             aria-roledescription="carousel"
-            aria-label="Catálogo de productos de ASOPROCA"
+            aria-label="Pasta de Cacao ASOPROCA"
             tabindex="0"
             data-controller="hero-carousel"
             data-hero-carousel-interval-value="5000"
@@ -21,53 +21,53 @@
                     aria-hidden="false"
                 >
                     <div class="hero-carousel__media">
-                        <img
-                            src="{{ asset('images/hero-cacao.jpg') }}"
-                            alt="Granos de cacao fermentados de ASOPROCA en Arenillas"
-                            width="1200"
-                            height="1200"
-                            fetchpriority="high"
-                            decoding="async"
-                            class="hero-carousel__img"
-                        >
+                        <picture>
+                            <source media="(max-width: 767.98px)" srcset="{{ asset('images/productos/carrusel_01_800x600.webp') }}">
+                            <img
+                                src="{{ asset('images/productos/carrusel_01_1920x700.webp') }}"
+                                alt="Bandeja y envases de Pasta de Cacao 100% pura ASOPROCA"
+                                width="1920"
+                                height="700"
+                                fetchpriority="high"
+                                decoding="async"
+                                style="object-position: center center;"
+                                class="hero-carousel__img"
+                            >
+                        </picture>
                         <div class="hero-carousel__scrim" aria-hidden="true"></div>
                     </div>
 
                     <div class="hero-carousel__content">
                         <h1 class="hero-title">
-                            <span data-i18n-es="Granos de cacao" data-i18n-en="Fermented cocoa">Granos de cacao</span>
-                            <span class="hero-title__accent" data-i18n-es="fermentados de origen." data-i18n-en="beans from origin.">fermentados de origen.</span>
+                            <span data-i18n-es="Pasta de cacao" data-i18n-en="100% pure origin">Pasta de cacao</span>
+                            <span class="hero-title__accent" data-i18n-es="100% pura de origen." data-i18n-en="cocoa paste.">100% pura de origen.</span>
                         </h1>
 
                         <p
                             class="hero-description"
-                            data-i18n-es="El corazón de nuestra producción. Granos seleccionados manualmente con fermentación en madera de laurel y secado al sol para exportación."
-                            data-i18n-en="The heart of our production. Hand-selected beans fermented in laurel wood boxes and sun-dried for export."
+                            data-i18n-es="Elaborada con granos seleccionados de Arenillas, molienda fina sin azúcar ni aditivos añadidos, lista para chocolatería, repostería y bebidas tradicionales."
+                            data-i18n-en="Made from selected Arenillas beans, finely ground with no added sugar or additives, ready for chocolate making, baking, and traditional drinks."
                         >
-                            El corazón de nuestra producción. Granos seleccionados manualmente con fermentación en madera de laurel y secado al sol para exportación.
+                            Elaborada con granos seleccionados de Arenillas, molienda fina sin azúcar ni aditivos añadidos, lista para chocolatería, repostería y bebidas tradicionales.
                         </p>
 
                         <div class="hero-actions">
-                            <a href="#catalogo" class="btn hero-btn-primary" data-i18n-es="Ver Especificaciones" data-i18n-en="View Specifications">
-                                <span class="hero-btn-label">Ver Especificaciones</span>
+                            <a href="#catalogo" class="btn hero-btn-primary" data-i18n-es="Ver Presentaciones" data-i18n-en="View Formats">
+                                <span class="hero-btn-label">Ver Presentaciones</span>
                                 <svg class="hero-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <line x1="5" y1="12" x2="19" y2="12"></line>
                                     <polyline points="12 5 19 12 12 19"></polyline>
                                 </svg>
                             </a>
 
-                            <a href="#contacto" class="btn hero-btn-outline" data-i18n-es="Solicitar Muestra" data-i18n-en="Request Sample">
-                                <span class="hero-btn-label">Solicitar Muestra</span>
+                            <a href="#contacto" class="btn hero-btn-outline" data-i18n-es="Solicitar Pedido" data-i18n-en="Request Order">
+                                <span class="hero-btn-label">Solicitar Pedido</span>
                                 <svg class="hero-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <line x1="5" y1="12" x2="19" y2="12"></line>
                                     <polyline points="12 5 19 12 12 19"></polyline>
                                 </svg>
                             </a>
                         </div>
-
-                        <p class="hero-tagline" data-i18n-es="Humedad &lt; 7% · Fermentación &gt; 75% · Origen Arenillas" data-i18n-en="Moisture &lt; 7% · Fermentation &gt; 75% · Arenillas Origin">
-                            Humedad &lt; 7% · Fermentación &gt; 75% · Origen Arenillas
-                        </p>
                     </div>
                 </article>
 
@@ -78,34 +78,38 @@
                     aria-hidden="true"
                 >
                     <div class="hero-carousel__media">
-                        <img
-                            src="{{ asset('images/hero-productores.jpg') }}"
-                            alt="Licor y manteca de cacao puro de ASOPROCA"
-                            width="1200"
-                            height="800"
-                            decoding="async"
-                            class="hero-carousel__img"
-                        >
+                        <picture>
+                            <source media="(max-width: 767.98px)" srcset="{{ asset('images/productos/carrusel_02_800x600.webp') }}">
+                            <img
+                                src="{{ asset('images/productos/carrusel_02_1920x700.webp') }}"
+                                alt="Diferentes presentaciones de Pasta de Cacao ASOPROCA"
+                                width="1920"
+                                height="700"
+                                decoding="async"
+                                style="object-position: center center;"
+                                class="hero-carousel__img"
+                            >
+                        </picture>
                         <div class="hero-carousel__scrim" aria-hidden="true"></div>
                     </div>
 
                     <div class="hero-carousel__content">
                         <h2 class="hero-title">
-                            <span data-i18n-es="Licor y manteca de" data-i18n-en="Pure cocoa liquor">Licor y manteca de</span>
-                            <span class="hero-title__accent" data-i18n-es="cacao 100% puro." data-i18n-en="and natural butter.">cacao 100% puro.</span>
+                            <span data-i18n-es="Presentaciones adaptadas" data-i18n-en="Formats tailored">Presentaciones adaptadas</span>
+                            <span class="hero-title__accent" data-i18n-es="a cada necesidad." data-i18n-en="to every need.">a cada necesidad.</span>
                         </h2>
 
                         <p
                             class="hero-description"
-                            data-i18n-es="Derivados industriales obtenidos por molienda y prensado mecánico, conservando los aceites naturales y el perfil aromático ecuatoriano."
-                            data-i18n-en="Industrial derivatives obtained by fine grinding and mechanical pressing, preserving natural fats and the Ecuadorian aroma profile."
+                            data-i18n-es="Disponible en envases herméticos de distintos tamaños para consumo familiar, cafeterías, pastelerías e industria."
+                            data-i18n-en="Available in airtight containers of various sizes for home use, coffee shops, bakeries, and food industry."
                         >
-                            Derivados industriales obtenidos por molienda y prensado mecánico, conservando los aceites naturales y el perfil aromático ecuatoriano.
+                            Disponible en envases herméticos de distintos tamaños para consumo familiar, cafeterías, pastelerías e industria.
                         </p>
 
                         <div class="hero-actions">
-                            <a href="#catalogo" class="btn hero-btn-primary" data-i18n-es="Explorar Derivados" data-i18n-en="Explore Derivatives">
-                                <span class="hero-btn-label">Explorar Derivados</span>
+                            <a href="#catalogo" class="btn hero-btn-primary" data-i18n-es="Explorar Tamaños" data-i18n-en="Explore Sizes">
+                                <span class="hero-btn-label">Explorar Tamaños</span>
                                 <svg class="hero-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <line x1="5" y1="12" x2="19" y2="12"></line>
                                     <polyline points="12 5 19 12 12 19"></polyline>
@@ -120,10 +124,6 @@
                                 </svg>
                             </a>
                         </div>
-
-                        <p class="hero-tagline" data-i18n-es="Pureza 100% · Grado Alimenticio · Cajas 25 kg" data-i18n-en="100% Purity · Food Grade · 25 kg Boxes">
-                            Pureza 100% · Grado Alimenticio · Cajas 25 kg
-                        </p>
                     </div>
                 </article>
 
@@ -134,30 +134,33 @@
                     aria-hidden="true"
                 >
                     <div class="hero-carousel__media">
-                        <img
-                            src="{{ asset('images/hero-cacao.jpg') }}"
-                            alt="Nibs de cacao tostado y crujiente de Arenillas"
-                            width="1200"
-                            height="1200"
-                            decoding="async"
-                            style="object-position: right 25%;"
-                            class="hero-carousel__img"
-                        >
+                        <picture>
+                            <source media="(max-width: 767.98px)" srcset="{{ asset('images/productos/carrusel_06_800x600.webp') }}">
+                            <img
+                                src="{{ asset('images/productos/carrusel_06_1920x700.webp') }}"
+                                alt="Barra de Pasta de Cacao y funda aluminizada sellada ASOPROCA"
+                                width="1920"
+                                height="700"
+                                decoding="async"
+                                style="object-position: center center;"
+                                class="hero-carousel__img"
+                            >
+                        </picture>
                         <div class="hero-carousel__scrim" aria-hidden="true"></div>
                     </div>
 
                     <div class="hero-carousel__content">
                         <h2 class="hero-title">
-                            <span data-i18n-es="Nibs de cacao tostado" data-i18n-en="Roasted crunchy cocoa">Nibs de cacao tostado</span>
-                            <span class="hero-title__accent" data-i18n-es="y crujiente." data-i18n-en="nibs from origin.">y crujiente.</span>
+                            <span data-i18n-es="En barra y empaque" data-i18n-en="In bars and sealed">En barra y empaque</span>
+                            <span class="hero-title__accent" data-i18n-es="sellado de alta barrera." data-i18n-en="high-barrier pouches.">sellado de alta barrera.</span>
                         </h2>
 
                         <p
                             class="hero-description"
-                            data-i18n-es="Trozos de cacao descascarillado y tostado medio, ideales para chocolatería fina, repostería saludable y consumo directo."
-                            data-i18n-en="Dehulled and medium-roasted cocoa nibs, ideal for fine chocolate making, healthy baking, and direct consumption."
+                            data-i18n-es="Funda aluminizada que protege el aroma, la manteca natural y la frescura de nuestra pasta de cacao desde Arenillas."
+                            data-i18n-en="Foil-lined pouch that protects the aroma, natural cocoa butter, and freshness of our cocoa paste from Arenillas."
                         >
-                            Trozos de cacao descascarillado y tostado medio, ideales para chocolatería fina, repostería saludable y consumo directo.
+                            Funda aluminizada que protege el aroma, la manteca natural y la frescura de nuestra pasta de cacao desde Arenillas.
                         </p>
 
                         <div class="hero-actions">
@@ -177,10 +180,6 @@
                                 </svg>
                             </a>
                         </div>
-
-                        <p class="hero-tagline" data-i18n-es="Sin Cáscara · Tostado Medio · Bolsas 5 kg / 25 kg" data-i18n-en="Shell-Free · Medium Roast · 5 kg / 25 kg Bags">
-                            Sin Cáscara · Tostado Medio · Bolsas 5 kg / 25 kg
-                        </p>
                     </div>
                 </article>
             </div>
@@ -244,283 +243,233 @@
             </ol>
         </section>
 
-        {# Interactive Product Explorer #}
-        <section id="catalogo" class="products-explorer" aria-labelledby="explorer-heading" data-controller="product-filter">
+        {# Alternating Editorial Cocoa Paste Showcase #}
+        <section id="catalogo" class="products-explorer" aria-labelledby="explorer-heading">
             <div class="container-fluid px-3 px-xl-4 products-explorer__container">
                 <div class="row align-items-end mb-4 mb-lg-5">
                     <div class="col-lg-7 mb-3 mb-lg-0">
-                        <span class="about-story__eyebrow" data-i18n-es="Líneas de exportación" data-i18n-en="Export lines">Líneas de exportación</span>
+                        <span class="about-story__eyebrow" data-i18n-es="Producto oficial" data-i18n-en="Official product">Producto oficial</span>
                         <h2 id="explorer-heading" class="about-story__title">
-                            <span data-i18n-es="Nuestros productos" data-i18n-en="Our origin">Nuestros productos</span>
-                            <span class="about-story__accent" data-i18n-es="de origen." data-i18n-en="products.">de origen.</span>
+                            <span data-i18n-es="Nuestra" data-i18n-en="Our pure">Nuestra</span>
+                            <span class="about-story__accent" data-i18n-es="pasta de cacao." data-i18n-en="cocoa paste.">pasta de cacao.</span>
                         </h2>
                         <div class="section-rule" aria-hidden="true"></div>
                     </div>
                     <div class="col-lg-5">
-                        <p class="products-explorer__lead" data-i18n-es="Selecciona cada línea para revisar su ficha técnica, notas sensoriales y formato de empaque para exportación." data-i18n-en="Select each line to review its technical sheet, sensory notes, and export packaging format.">
-                            Selecciona cada línea para revisar su ficha técnica, notas sensoriales y formato de empaque para exportación.
+                        <p class="products-explorer__lead" data-i18n-es="Explora cada presentación oficial de nuestra pasta de cacao 100% pura, su detalle técnico y el formato ideal para tu consumo o negocio." data-i18n-en="Explore each official presentation of our 100% pure cocoa paste, its technical details, and the ideal format for your home or business.">
+                            Explora cada presentación oficial de nuestra pasta de cacao 100% pura, su detalle técnico y el formato ideal para tu consumo o negocio.
                         </p>
                     </div>
                 </div>
 
-                <div class="row align-items-stretch">
-                    <div class="col-lg-4 mb-4 mb-lg-0">
-                        <div class="products-tabs" role="tablist" aria-label="Líneas de producto">
-                            <button
-                                type="button"
-                                class="products-tab is-active"
-                                role="tab"
-                                aria-selected="true"
-                                data-product="beans"
-                                data-product-filter-target="tab"
-                                data-action="click->product-filter#select"
-                            >
-                                <span class="products-tab__num">01</span>
-                                <span class="products-tab__text">
-                                    <span class="products-tab__title" data-i18n-es="Grano Fermentado" data-i18n-en="Fermented Cocoa Beans">Grano Fermentado</span>
-                                    <span class="products-tab__sub" data-i18n-es="Cacao en grano seco de origen" data-i18n-en="Dried origin cocoa beans">Cacao en grano seco de origen</span>
-                                </span>
-                            </button>
+                <div class="product-showcase-list">
+                    {# 01: Envase Individual (Image Left, Text Right) #}
+                    <article class="product-showcase">
+                        <div class="row align-items-center">
+                            <div class="col-md-5 mb-4 mb-md-0">
+                                <div class="product-showcase__media">
+                                    <img
+                                        src="{{ asset('images/productos/fichas_02_900x900.webp') }}"
+                                        alt="Envase individual de pasta de cacao ASOPROCA"
+                                        width="900"
+                                        height="900"
+                                        loading="lazy"
+                                        decoding="async"
+                                        class="product-showcase__img"
+                                    >
+                                </div>
+                            </div>
+                            <div class="col-md-7 pl-md-4">
+                                <div class="product-showcase__body">
+                                    <span class="product-showcase__eyebrow">
+                                        <span class="product-showcase__num">01</span>
+                                        <span data-i18n-es="Presentación práctica y sellada" data-i18n-en="Practical sealed container">Presentación práctica y sellada</span>
+                                    </span>
+                                    <h3 class="product-showcase__title" data-i18n-es="Pasta de Cacao · Envase Individual" data-i18n-en="Cocoa Paste · Individual Container">Pasta de Cacao · Envase Individual</h3>
+                                    <p class="product-showcase__desc" data-i18n-es="Pasta de cacao 100% pura de Arenillas en envase transparente con tapa hermética, ideal para preparar chocolate de taza, postres y coberturas." data-i18n-en="100% pure Arenillas cocoa paste in a clear airtight container, ideal for hot chocolate, desserts, and glazes.">
+                                        Pasta de cacao 100% pura de Arenillas en envase transparente con tapa hermética, ideal para preparar chocolate de taza, postres y coberturas.
+                                    </p>
 
-                            <button
-                                type="button"
-                                class="products-tab"
-                                role="tab"
-                                aria-selected="false"
-                                data-product="liquor"
-                                data-product-filter-target="tab"
-                                data-action="click->product-filter#select"
-                            >
-                                <span class="products-tab__num">02</span>
-                                <span class="products-tab__text">
-                                    <span class="products-tab__title" data-i18n-es="Licor de Cacao" data-i18n-en="Cocoa Liquor">Licor de Cacao</span>
-                                    <span class="products-tab__sub" data-i18n-es="Pasta fluida 100% pura" data-i18n-en="100% pure fluid cocoa mass">Pasta fluida 100% pura</span>
-                                </span>
-                            </button>
+                                    <div class="product-showcase__highlights">
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Composición" data-i18n-en="Composition">Composición</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="100% Cacao de Arenillas" data-i18n-en="100% Arenillas Cocoa">100% Cacao de Arenillas</span>
+                                        </div>
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Aditivos" data-i18n-en="Additives">Aditivos</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="Sin azúcar ni conservantes" data-i18n-en="No sugar or preservatives">Sin azúcar ni conservantes</span>
+                                        </div>
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Envase" data-i18n-en="Container">Envase</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="Tarrina hermética reutilizable" data-i18n-en="Reusable airtight tub">Tarrina hermética reutilizable</span>
+                                        </div>
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Uso recomendado" data-i18n-en="Recommended use">Uso recomendado</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="Bebidas, repostería y chocolatería" data-i18n-en="Drinks, baking &amp; chocolate">Bebidas, repostería y chocolatería</span>
+                                        </div>
+                                    </div>
 
-                            <button
-                                type="button"
-                                class="products-tab"
-                                role="tab"
-                                aria-selected="false"
-                                data-product="butter"
-                                data-product-filter-target="tab"
-                                data-action="click->product-filter#select"
-                            >
-                                <span class="products-tab__num">03</span>
-                                <span class="products-tab__text">
-                                    <span class="products-tab__title" data-i18n-es="Manteca de Cacao" data-i18n-en="Cocoa Butter">Manteca de Cacao</span>
-                                    <span class="products-tab__sub" data-i18n-es="Prensado mecánico natural" data-i18n-en="Natural mechanical pressing">Prensado mecánico natural</span>
-                                </span>
-                            </button>
-
-                            <button
-                                type="button"
-                                class="products-tab"
-                                role="tab"
-                                aria-selected="false"
-                                data-product="nibs"
-                                data-product-filter-target="tab"
-                                data-action="click->product-filter#select"
-                            >
-                                <span class="products-tab__num">04</span>
-                                <span class="products-tab__text">
-                                    <span class="products-tab__title" data-i18n-es="Nibs de Cacao" data-i18n-en="Cocoa Nibs">Nibs de Cacao</span>
-                                    <span class="products-tab__sub" data-i18n-es="Grano tostado y descascarillado" data-i18n-en="Roasted &amp; dehulled nibs">Grano tostado y descascarillado</span>
-                                </span>
-                            </button>
+                                    <a href="#contacto" class="btn product-showcase__cta" data-i18n-es="Solicitar Pedido" data-i18n-en="Request Order">Solicitar Pedido</a>
+                                </div>
+                            </div>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="col-lg-8">
-                        {# Panel 1: Grano Fermentado #}
-                        <article class="product-detail" role="tabpanel" data-product="beans" data-product-filter-target="panel" aria-hidden="false">
-                            <div class="row no-gutters">
-                                <div class="col-md-5">
-                                    <div class="product-detail__media">
-                                        <img src="{{ asset('images/hero-cacao.jpg') }}" alt="Grano de cacao fermentado de ASOPROCA" width="1200" height="1200" loading="lazy" decoding="async" class="product-detail__img">
-                                    </div>
-                                </div>
-                                <div class="col-md-7">
-                                    <div class="product-detail__content">
-                                        <span class="product-detail__tag" data-i18n-es="Origen Arenillas" data-i18n-en="Arenillas Origin">Origen Arenillas</span>
-                                        <h3 class="product-detail__title" data-i18n-es="Grano Fermentado" data-i18n-en="Fermented Cocoa Beans">Grano Fermentado</h3>
-                                        <p class="product-detail__desc" data-i18n-es="Nuestro producto insignia, fermentado en cajones de madera de laurel y secado al sol en marquesinas para desarrollar notas aromáticas finas." data-i18n-en="Our flagship product, fermented in laurel wood boxes and sun-dried on raised decks to develop fine aromatic notes.">
-                                            Nuestro producto insignia, fermentado en cajones de madera de laurel y secado al sol en marquesinas para desarrollar notas aromáticas finas.
-                                        </p>
-
-                                        <ul class="product-detail__specs">
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Humedad máxima" data-i18n-en="Max moisture">Humedad máxima</span>
-                                                <span class="product-detail__spec-val">&lt; 7%</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Fermentación" data-i18n-en="Fermentation">Fermentación</span>
-                                                <span class="product-detail__spec-val">&gt; 75%</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Peso promedio" data-i18n-en="Bean weight">Peso promedio</span>
-                                                <span class="product-detail__spec-val">&gt; 1.0 g / grano</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Perfil sensorial" data-i18n-en="Sensory profile">Perfil sensorial</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Floral · Frutal · Nuez" data-i18n-en="Floral · Fruity · Nutty">Floral · Frutal · Nuez</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Empaque estándar" data-i18n-en="Standard packaging">Empaque estándar</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Sacos yute / GrainPro 50–69 kg" data-i18n-en="Jute / GrainPro 50–69 kg bags">Sacos yute / GrainPro 50–69 kg</span>
-                                            </li>
-                                        </ul>
-
-                                        <div class="product-detail__actions">
-                                            <a href="#contacto" class="btn product-detail__btn-primary" data-i18n-es="Solicitar Muestra" data-i18n-en="Request Sample">Solicitar Muestra</a>
-                                        </div>
-                                    </div>
+                    {# 02: Línea Multi-tamaño (Text Left, Image Right on Desktop) #}
+                    <article class="product-showcase">
+                        <div class="row align-items-center">
+                            <div class="col-md-5 mb-4 mb-md-0 order-md-2">
+                                <div class="product-showcase__media">
+                                    <img
+                                        src="{{ asset('images/productos/fichas_05_900x900.webp') }}"
+                                        alt="Envases de pasta de cacao en varios tamaños ASOPROCA"
+                                        width="900"
+                                        height="900"
+                                        loading="lazy"
+                                        decoding="async"
+                                        class="product-showcase__img"
+                                    >
                                 </div>
                             </div>
-                        </article>
+                            <div class="col-md-7 pr-md-4 order-md-1">
+                                <div class="product-showcase__body">
+                                    <span class="product-showcase__eyebrow">
+                                        <span class="product-showcase__num">02</span>
+                                        <span data-i18n-es="Variedad de formatos" data-i18n-en="Multiple formats">Variedad de formatos</span>
+                                    </span>
+                                    <h3 class="product-showcase__title" data-i18n-es="Pasta de Cacao · Línea Multi-tamaño" data-i18n-en="Cocoa Paste · Multi-Size Line">Pasta de Cacao · Línea Multi-tamaño</h3>
+                                    <p class="product-showcase__desc" data-i18n-es="Cuatro tamaños pensados para cada tipo de cliente: desde degustación y hogar hasta cafeterías, panaderías y distribuidores." data-i18n-en="Four sizes designed for every customer: from tasting and home use to coffee shops, bakeries, and distributors.">
+                                        Cuatro tamaños pensados para cada tipo de cliente: desde degustación y hogar hasta cafeterías, panaderías y distribuidores.
+                                    </p>
 
-                        {# Panel 2: Licor de Cacao #}
-                        <article class="product-detail d-none" role="tabpanel" data-product="liquor" data-product-filter-target="panel" aria-hidden="true">
-                            <div class="row no-gutters">
-                                <div class="col-md-5">
-                                    <div class="product-detail__media">
-                                        <img src="{{ asset('images/hero-productores.jpg') }}" alt="Licor de cacao 100% puro de ASOPROCA" width="1200" height="800" loading="lazy" decoding="async" class="product-detail__img">
-                                    </div>
-                                </div>
-                                <div class="col-md-7">
-                                    <div class="product-detail__content">
-                                        <span class="product-detail__tag" data-i18n-es="Pureza 100%" data-i18n-en="100% Purity">Pureza 100%</span>
-                                        <h3 class="product-detail__title" data-i18n-es="Licor de Cacao" data-i18n-en="Cocoa Liquor">Licor de Cacao</h3>
-                                        <p class="product-detail__desc" data-i18n-es="Pasta fluida de cacao obtenida por molienda fina de granos tostados, ideal para coberturas y chocolates artesanales bean-to-bar." data-i18n-en="Fluid cocoa mass obtained by fine grinding of roasted beans, ideal for couverture and bean-to-bar craft chocolate.">
-                                            Pasta fluida de cacao obtenida por molienda fina de granos tostados, ideal para coberturas y chocolates artesanales bean-to-bar.
-                                        </p>
-
-                                        <ul class="product-detail__specs">
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Pureza" data-i18n-en="Purity">Pureza</span>
-                                                <span class="product-detail__spec-val">100% Cacao</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Proceso" data-i18n-en="Process">Proceso</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Molienda fina · Micro-filtrado" data-i18n-en="Fine grinding · Micro-filtered">Molienda fina · Micro-filtrado</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Materia grasa" data-i18n-en="Fat content">Materia grasa</span>
-                                                <span class="product-detail__spec-val">52–54%</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Perfil sensorial" data-i18n-en="Sensory profile">Perfil sensorial</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Intenso · Caramelo · Tostado" data-i18n-en="Intense · Caramel · Roasted">Intenso · Caramelo · Tostado</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Empaque estándar" data-i18n-en="Standard packaging">Empaque estándar</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Cajas 25 kg (bloques / gotas)" data-i18n-en="25 kg boxes (blocks / drops)">Cajas 25 kg (bloques / gotas)</span>
-                                            </li>
-                                        </ul>
-
-                                        <div class="product-detail__actions">
-                                            <a href="#contacto" class="btn product-detail__btn-primary" data-i18n-es="Solicitar Muestra" data-i18n-en="Request Sample">Solicitar Muestra</a>
+                                    <div class="product-showcase__highlights">
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Presentaciones" data-i18n-en="Formats">Presentaciones</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="Personal · Mediana · Familiar · Mayorista" data-i18n-en="Personal · Medium · Family · Wholesale">Personal · Mediana · Familiar · Mayorista</span>
+                                        </div>
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Cierre" data-i18n-en="Closure">Cierre</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="Tapa a presión hermética" data-i18n-en="Airtight snap lid">Tapa a presión hermética</span>
+                                        </div>
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Conservación" data-i18n-en="Storage">Conservación</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="Lugar fresco y seco" data-i18n-en="Cool, dry place">Lugar fresco y seco</span>
+                                        </div>
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Disponibilidad" data-i18n-en="Availability">Disponibilidad</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="Venta unitaria y por cajas" data-i18n-en="Single units and bulk cases">Venta unitaria y por cajas</span>
                                         </div>
                                     </div>
+
+                                    <a href="#contacto" class="btn product-showcase__cta" data-i18n-es="Cotizar por Volumen" data-i18n-en="Request Volume Quote">Cotizar por Volumen</a>
                                 </div>
                             </div>
-                        </article>
+                        </div>
+                    </article>
 
-                        {# Panel 3: Manteca de Cacao #}
-                        <article class="product-detail d-none" role="tabpanel" data-product="butter" data-product-filter-target="panel" aria-hidden="true">
-                            <div class="row no-gutters">
-                                <div class="col-md-5">
-                                    <div class="product-detail__media">
-                                        <img src="{{ asset('images/hero-cacao.jpg') }}" alt="Manteca de cacao prensada mecánicamente" width="1200" height="1200" loading="lazy" decoding="async" style="object-position: left 60%;" class="product-detail__img">
-                                    </div>
+                    {# 03: Barra en Funda Sellada (Image Left, Text Right) #}
+                    <article class="product-showcase">
+                        <div class="row align-items-center">
+                            <div class="col-md-5 mb-4 mb-md-0">
+                                <div class="product-showcase__media">
+                                    <img
+                                        src="{{ asset('images/productos/fichas_03_900x900.webp') }}"
+                                        alt="Barra de pasta de cacao y funda sellada ASOPROCA"
+                                        width="900"
+                                        height="900"
+                                        loading="lazy"
+                                        decoding="async"
+                                        class="product-showcase__img"
+                                    >
                                 </div>
-                                <div class="col-md-7">
-                                    <div class="product-detail__content">
-                                        <span class="product-detail__tag" data-i18n-es="Grado alimenticio" data-i18n-en="Food grade">Grado alimenticio</span>
-                                        <h3 class="product-detail__title" data-i18n-es="Manteca de Cacao" data-i18n-en="Cocoa Butter">Manteca de Cacao</h3>
-                                        <p class="product-detail__desc" data-i18n-es="Grasa vegetal extraída mecánicamente de granos seleccionados, disponible en versión natural o desodorizada para chocolatería y cosmética." data-i18n-en="Vegetable fat mechanically pressed from selected beans, available in natural or deodorized versions for chocolate and cosmetics.">
-                                            Grasa vegetal extraída mecánicamente de granos seleccionados, disponible en versión natural o desodorizada para chocolatería y cosmética.
-                                        </p>
+                            </div>
+                            <div class="col-md-7 pl-md-4">
+                                <div class="product-showcase__body">
+                                    <span class="product-showcase__eyebrow">
+                                        <span class="product-showcase__num">03</span>
+                                        <span data-i18n-es="Alta barrera" data-i18n-en="High barrier">Alta barrera</span>
+                                    </span>
+                                    <h3 class="product-showcase__title" data-i18n-es="Pasta de Cacao · Barra y Funda Sellada" data-i18n-en="Cocoa Paste · Bar &amp; Sealed Pouch">Pasta de Cacao · Barra y Funda Sellada</h3>
+                                    <p class="product-showcase__desc" data-i18n-es="Barra sólida fácil de dosificar y fundir, protegida en funda aluminizada termo-sellada que preserva el aroma intenso del cacao." data-i18n-en="Solid bar easy to portion and melt, protected in a heat-sealed foil pouch that preserves the intense cocoa aroma.">
+                                        Barra sólida fácil de dosificar y fundir, protegida en funda aluminizada termo-sellada que preserva el aroma intenso del cacao.
+                                    </p>
 
-                                        <ul class="product-detail__specs">
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Estándar" data-i18n-en="Standard">Estándar</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Grado Alimenticio" data-i18n-en="Food Grade">Grado Alimenticio</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Color" data-i18n-en="Color">Color</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Marfil natural" data-i18n-en="Natural ivory">Marfil natural</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Extracción" data-i18n-en="Extraction">Extracción</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Prensado mecánico" data-i18n-en="Mechanical pressing">Prensado mecánico</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Perfil" data-i18n-en="Profile">Perfil</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Sedosa · Ligera · Aroma Puro" data-i18n-en="Silky · Light · Pure Aroma">Sedosa · Ligera · Aroma Puro</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Empaque estándar" data-i18n-en="Standard packaging">Empaque estándar</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Cajas 25 kg con bolsa interior" data-i18n-en="25 kg lined boxes">Cajas 25 kg con bolsa interior</span>
-                                            </li>
-                                        </ul>
-
-                                        <div class="product-detail__actions">
-                                            <a href="#contacto" class="btn product-detail__btn-primary" data-i18n-es="Solicitar Muestra" data-i18n-en="Request Sample">Solicitar Muestra</a>
+                                    <div class="product-showcase__highlights">
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Formato" data-i18n-en="Format">Formato</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="Barra sólida fraccionable" data-i18n-en="Breakable solid bar">Barra sólida fraccionable</span>
+                                        </div>
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Empaque" data-i18n-en="Packaging">Empaque</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="Funda aluminizada termo-sellada" data-i18n-en="Heat-sealed foil pouch">Funda aluminizada termo-sellada</span>
+                                        </div>
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Protección" data-i18n-en="Protection">Protección</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="Barrera contra humedad y luz" data-i18n-en="Moisture and light barrier">Barrera contra humedad y luz</span>
+                                        </div>
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Aplicación" data-i18n-en="Application">Aplicación</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="Fundido directo y rallado" data-i18n-en="Direct melting and grating">Fundido directo y rallado</span>
                                         </div>
                                     </div>
+
+                                    <a href="#contacto" class="btn product-showcase__cta" data-i18n-es="Solicitar Muestra" data-i18n-en="Request Sample">Solicitar Muestra</a>
                                 </div>
                             </div>
-                        </article>
+                        </div>
+                    </article>
 
-                        {# Panel 4: Nibs de Cacao #}
-                        <article class="product-detail d-none" role="tabpanel" data-product="nibs" data-product-filter-target="panel" aria-hidden="true">
-                            <div class="row no-gutters">
-                                <div class="col-md-5">
-                                    <div class="product-detail__media">
-                                        <img src="{{ asset('images/hero-productores.jpg') }}" alt="Nibs de cacao tostado y crujiente" width="1200" height="800" loading="lazy" decoding="async" style="object-position: right 40%;" class="product-detail__img">
-                                    </div>
+                    {# 04: Pasta Pura Artesanal (Text Left, Image Right on Desktop) #}
+                    <article class="product-showcase">
+                        <div class="row align-items-center">
+                            <div class="col-md-5 mb-4 mb-md-0 order-md-2">
+                                <div class="product-showcase__media">
+                                    <img
+                                        src="{{ asset('images/productos/fichas_01_900x900.webp') }}"
+                                        alt="Textura natural de la pasta de cacao ASOPROCA"
+                                        width="900"
+                                        height="900"
+                                        loading="lazy"
+                                        decoding="async"
+                                        class="product-showcase__img"
+                                    >
                                 </div>
-                                <div class="col-md-7">
-                                    <div class="product-detail__content">
-                                        <span class="product-detail__tag" data-i18n-es="Tostado medio" data-i18n-en="Medium roast">Tostado medio</span>
-                                        <h3 class="product-detail__title" data-i18n-es="Nibs de Cacao" data-i18n-en="Cocoa Nibs">Nibs de Cacao</h3>
-                                        <p class="product-detail__desc" data-i18n-es="Corazón del grano descascarillado, tostado y triturado con precisión, conservando antioxidantes naturales y textura crujiente." data-i18n-en="Dehulled, precision-roasted, and crushed cocoa bean nibs, preserving natural antioxidants and a crisp texture.">
-                                            Corazón del grano descascarillado, tostado y triturado con precisión, conservando antioxidantes naturales y textura crujiente.
-                                        </p>
+                            </div>
+                            <div class="col-md-7 pr-md-4 order-md-1">
+                                <div class="product-showcase__body">
+                                    <span class="product-showcase__eyebrow">
+                                        <span class="product-showcase__num">04</span>
+                                        <span data-i18n-es="Calidad artesanal" data-i18n-en="Artisanal quality">Calidad artesanal</span>
+                                    </span>
+                                    <h3 class="product-showcase__title" data-i18n-es="Pasta de Cacao · Textura y Pureza" data-i18n-en="Cocoa Paste · Texture &amp; Purity">Pasta de Cacao · Textura y Pureza</h3>
+                                    <p class="product-showcase__desc" data-i18n-es="Obtenida mediante tostado controlado y molienda cuidadosa que conserva intacta la manteca natural y las notas florales y frutales del grano." data-i18n-en="Obtained through controlled roasting and careful grinding that preserves the natural cocoa butter and floral, fruity bean notes.">
+                                        Obtenida mediante tostado controlado y molienda cuidadosa que conserva intacta la manteca natural y las notas florales y frutales del grano.
+                                    </p>
 
-                                        <ul class="product-detail__specs">
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Limpieza" data-i18n-en="Purity">Limpieza</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Sin cáscara" data-i18n-en="Shell-free">Sin cáscara</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Tueste" data-i18n-en="Roast">Tueste</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Tostado medio" data-i18n-en="Medium roast">Tostado medio</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Textura" data-i18n-en="Texture">Textura</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Crujiente natural" data-i18n-en="Natural crunch">Crujiente natural</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Atributos" data-i18n-en="Attributes">Atributos</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Energía · Cacao Puro · Antioxidantes" data-i18n-en="Energy · Pure Cocoa · Antioxidants">Energía · Cacao Puro · Antioxidantes</span>
-                                            </li>
-                                            <li>
-                                                <span class="product-detail__spec-key" data-i18n-es="Empaque estándar" data-i18n-en="Standard packaging">Empaque estándar</span>
-                                                <span class="product-detail__spec-val" data-i18n-es="Bolsas 5 kg / Sacos 25 kg" data-i18n-en="5 kg pouches / 25 kg bags">Bolsas 5 kg / Sacos 25 kg</span>
-                                            </li>
-                                        </ul>
-
-                                        <div class="product-detail__actions">
-                                            <a href="#contacto" class="btn product-detail__btn-primary" data-i18n-es="Solicitar Muestra" data-i18n-en="Request Sample">Solicitar Muestra</a>
+                                    <div class="product-showcase__highlights">
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Proceso" data-i18n-en="Process">Proceso</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="Tostado suave y molienda fina" data-i18n-en="Gentle roast &amp; fine grind">Tostado suave y molienda fina</span>
+                                        </div>
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Manteca natural" data-i18n-en="Natural butter">Manteca natural</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="100% propia del grano" data-i18n-en="100% native bean butter">100% propia del grano</span>
+                                        </div>
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Perfil sensorial" data-i18n-en="Sensory profile">Perfil sensorial</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="Intenso · Floral · Frutal" data-i18n-en="Intense · Floral · Fruity">Intenso · Floral · Frutal</span>
+                                        </div>
+                                        <div class="product-showcase__chip">
+                                            <span class="product-showcase__chip-label" data-i18n-es="Origen" data-i18n-en="Origin">Origen</span>
+                                            <span class="product-showcase__chip-val" data-i18n-es="Arenillas, El Oro · Ecuador" data-i18n-en="Arenillas, El Oro · Ecuador">Arenillas, El Oro · Ecuador</span>
                                         </div>
                                     </div>
+
+                                    <a href="#contacto" class="btn product-showcase__cta" data-i18n-es="Contactar Ventas" data-i18n-en="Contact Sales">Contactar Ventas</a>
                                 </div>
                             </div>
-                        </article>
-                    </div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
