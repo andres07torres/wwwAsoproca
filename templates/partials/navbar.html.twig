@@ -7,7 +7,7 @@
 			</a>
 
 			<div class="d-flex d-xl-none align-items-center site-navbar__mobile-actions">
-				<a href="#contacto" class="btn site-navbar__cta site-navbar__cta--compact" data-i18n-es="Contáctanos" data-i18n-en="Contact">
+				<a href="{{ path('app_contact') }}" class="btn site-navbar__cta site-navbar__cta--compact" data-i18n-es="Contáctanos" data-i18n-en="Contact">
 					<span class="site-navbar__cta-label">Contáctanos</span>
 				</a>
 
@@ -36,16 +36,10 @@
 						<a href="{{ path('app_products') }}" class="nav-link site-navbar__link {{ app.request.attributes.get('_route') == 'app_products' ? 'active is-active' : '' }}" {% if app.request.attributes.get('_route') == 'app_products' %} aria-current="page" {% endif %} data-i18n-es="Productos" data-i18n-en="Products" data-action="click->navbar#close">Productos</a>
 					</li>
 					<li class="nav-item">
-						<a href="#proceso" class="nav-link site-navbar__link" data-i18n-es="Proceso" data-i18n-en="Process" data-action="click->navbar#close">Proceso</a>
+						<a href="{{ path('app_process') }}" class="nav-link site-navbar__link {{ app.request.attributes.get('_route') == 'app_process' ? 'active is-active' : '' }}" {% if app.request.attributes.get('_route') == 'app_process' %} aria-current="page" {% endif %} data-i18n-es="Proceso" data-i18n-en="Process" data-action="click->navbar#close">Proceso</a>
 					</li>
 					<li class="nav-item">
-						<a href="#socios" class="nav-link site-navbar__link" data-i18n-es="Socios" data-i18n-en="Members" data-action="click->navbar#close">Socios</a>
-					</li>
-					<li class="nav-item">
-						<a href="#noticias" class="nav-link site-navbar__link" data-i18n-es="Noticias" data-i18n-en="News" data-action="click->navbar#close">Noticias</a>
-					</li>
-					<li class="nav-item">
-						<a href="#sostenibilidad" class="nav-link site-navbar__link" data-i18n-es="Sostenibilidad" data-i18n-en="Sustainability" data-action="click->navbar#close">Sostenibilidad</a>
+						<a href="{{ path('app_contact') }}" class="nav-link site-navbar__link {{ app.request.attributes.get('_route') == 'app_contact' ? 'active is-active' : '' }}" {% if app.request.attributes.get('_route') == 'app_contact' %} aria-current="page" {% endif %} data-i18n-es="Contáctanos" data-i18n-en="Contact Us" data-action="click->navbar#close">Contáctanos</a>
 					</li>
 				</ul>
 
@@ -111,7 +105,7 @@
 						<span class="site-navbar__lang-code" data-language-switcher-target="label">ES</span>
 					</button>
 
-					<a href="#contacto" class="btn d-none d-xl-inline-flex site-navbar__cta" data-i18n-es="Contáctanos" data-i18n-en="Contact">
+					<a href="{{ path('app_contact') }}" class="btn d-none d-xl-inline-flex site-navbar__cta" data-i18n-es="Contáctanos" data-i18n-en="Contact">
 						<span class="site-navbar__cta-label">Contáctanos</span>
 					</a>
 				</div>

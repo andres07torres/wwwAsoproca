@@ -1,0 +1,264 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Proceso | ASOPROCA - Asociación de Productores de Cacao de Arenillas
+{% endblock %}
+
+{% block body %}
+    <main>
+        {# Process Hero Banner #}
+        <section class="about-hero" aria-labelledby="process-hero-heading">
+            <div class="about-hero__media" aria-hidden="true">
+                <img src="{{ asset('images/hero-cacao.jpg') }}" alt="" width="1200" height="800" fetchpriority="high" decoding="async" class="about-hero__img">
+                <div class="about-hero__scrim"></div>
+            </div>
+
+            <div class="container-fluid px-3 px-xl-4 about-hero__container">
+                <div class="about-hero__body">
+                    <span class="about-hero__eyebrow" data-i18n-es="Trazabilidad y calidad" data-i18n-en="Traceability &amp; quality">Trazabilidad y calidad</span>
+                    <h1 id="process-hero-heading" class="about-hero__title">
+                        <span data-i18n-es="Del cultivo en Arenillas" data-i18n-en="From Arenillas farms">Del cultivo en Arenillas</span>
+                        <span class="about-hero__accent" data-i18n-es="a la pasta de cacao." data-i18n-en="to pure cocoa paste.">a la pasta de cacao.</span>
+                    </h1>
+                    <div class="section-rule" aria-hidden="true"></div>
+                    <p class="about-hero__lead" data-i18n-es="Cada lote sigue un protocolo técnico estandarizado de cosecha, fermentación, secado y molienda para preservar intacto el perfil fino de aroma." data-i18n-en="Every batch follows a standardized technical protocol of harvesting, fermentation, drying, and grinding to preserve the fine aroma profile intact.">
+                        Cada lote sigue un protocolo técnico estandarizado de cosecha, fermentación, secado y molienda para preservar intacto el perfil fino de aroma.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        {# 6-Stage Cacao Transformation Process #}
+        <section id="etapas" class="process-stages" aria-labelledby="stages-heading">
+            <div class="container-fluid px-3 px-xl-4 process-stages__container">
+                <div class="row align-items-end mb-4 mb-lg-5">
+                    <div class="col-lg-7 mb-3 mb-lg-0">
+                        <span class="about-story__eyebrow" data-i18n-es="Etapas productivas" data-i18n-en="Production stages">Etapas productivas</span>
+                        <h2 id="stages-heading" class="about-story__title">
+                            <span data-i18n-es="Cuidado técnico en" data-i18n-en="Technical care at">Cuidado técnico en</span>
+                            <span class="about-story__accent" data-i18n-es="cada etapa." data-i18n-en="every stage.">cada etapa.</span>
+                        </h2>
+                        <div class="section-rule" aria-hidden="true"></div>
+                    </div>
+                    <div class="col-lg-5">
+                        <p class="process-stages__lead" data-i18n-es="Seis pasos controlados que aseguran pureza, uniformidad y trazabilidad desde la finca del socio hasta el empaque final." data-i18n-en="Six controlled steps that ensure purity, uniformity, and traceability from the member farm to final packaging.">
+                            Seis pasos controlados que aseguran pureza, uniformidad y trazabilidad desde la finca del socio hasta el empaque final.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="process-stages-grid">
+                    <article class="about-org-card">
+                        <div class="process-stage__head">
+                            <span class="about-value-card__icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                                    <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                                </svg>
+                            </span>
+                            <span class="about-org-card__num">01</span>
+                        </div>
+                        <h3 class="about-org-card__title" data-i18n-es="Cosecha selectiva" data-i18n-en="Selective harvesting">Cosecha selectiva</h3>
+                        <p class="about-org-card__desc" data-i18n-es="Recolección manual de mazorcas maduras en su punto óptimo de azúcares, evitando granos verdes o sobremaduros." data-i18n-en="Hand-picking ripe pods at peak sugar content, avoiding unripe or overripe beans.">
+                            Recolección manual de mazorcas maduras en su punto óptimo de azúcares, evitando granos verdes o sobremaduros.
+                        </p>
+                    </article>
+
+                    <article class="about-org-card">
+                        <div class="process-stage__head">
+                            <span class="about-value-card__icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"></path>
+                                </svg>
+                            </span>
+                            <span class="about-org-card__num">02</span>
+                        </div>
+                        <h3 class="about-org-card__title" data-i18n-es="Fermentación controlada" data-i18n-en="Controlled fermentation">Fermentación controlada</h3>
+                        <p class="about-org-card__desc" data-i18n-es="Fermentación en cajones de madera durante 5 a 6 días con volteos programados para desarrollar notas florales y frutales." data-i18n-en="Wooden-box fermentation for 5 to 6 days with scheduled turns to develop floral and fruity notes.">
+                            Fermentación en cajones de madera durante 5 a 6 días con volteos programados para desarrollar notas florales y frutales.
+                        </p>
+                    </article>
+
+                    <article class="about-org-card">
+                        <div class="process-stage__head">
+                            <span class="about-value-card__icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="4"></circle>
+                                    <path d="M12 2v2"></path>
+                                    <path d="M12 20v2"></path>
+                                    <path d="m4.93 4.93 1.41 1.41"></path>
+                                    <path d="m17.66 17.66 1.41 1.41"></path>
+                                    <path d="M2 12h2"></path>
+                                    <path d="M20 12h2"></path>
+                                    <path d="m6.34 17.66-1.41 1.41"></path>
+                                    <path d="m19.07 4.93-1.41 1.41"></path>
+                                </svg>
+                            </span>
+                            <span class="about-org-card__num">03</span>
+                        </div>
+                        <h3 class="about-org-card__title" data-i18n-es="Secado natural" data-i18n-en="Natural sun drying">Secado natural</h3>
+                        <p class="about-org-card__desc" data-i18n-es="Secado lento al sol en tendales elevados hasta alcanzar una humedad menor al 7%, protegiendo la calidad interna." data-i18n-en="Slow sun drying on raised beds until moisture drops below 7%, protecting internal bean quality.">
+                            Secado lento al sol en tendales elevados hasta alcanzar una humedad menor al 7%, protegiendo la calidad interna.
+                        </p>
+                    </article>
+
+                    <article class="about-org-card">
+                        <div class="process-stage__head">
+                            <span class="about-value-card__icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path>
+                                </svg>
+                            </span>
+                            <span class="about-org-card__num">04</span>
+                        </div>
+                        <h3 class="about-org-card__title" data-i18n-es="Clasificación y tostado" data-i18n-en="Sorting &amp; roasting">Clasificación y tostado</h3>
+                        <p class="about-org-card__desc" data-i18n-es="Limpieza, selección por calibre y tostado suave controlado que despierta el aroma intenso del cacao de Arenillas." data-i18n-en="Cleaning, size grading, and gentle controlled roasting that unlocks the intense aroma of Arenillas cocoa.">
+                            Limpieza, selección por calibre y tostado suave controlado que despierta el aroma intenso del cacao de Arenillas.
+                        </p>
+                    </article>
+
+                    <article class="about-org-card">
+                        <div class="process-stage__head">
+                            <span class="about-value-card__icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+                                </svg>
+                            </span>
+                            <span class="about-org-card__num">05</span>
+                        </div>
+                        <h3 class="about-org-card__title" data-i18n-es="Molienda fina" data-i18n-en="Fine grinding">Molienda fina</h3>
+                        <p class="about-org-card__desc" data-i18n-es="Refinación cuidadosa que conserva intacta la manteca natural del grano para obtener pasta 100% pura sin aditivos." data-i18n-en="Careful refining that keeps native cocoa butter intact to achieve 100% pure paste with no additives.">
+                            Refinación cuidadosa que conserva intacta la manteca natural del grano para obtener pasta 100% pura sin aditivos.
+                        </p>
+                    </article>
+
+                    <article class="about-org-card">
+                        <div class="process-stage__head">
+                            <span class="about-value-card__icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+                                    <path d="m9 12 2 2 4-4"></path>
+                                </svg>
+                            </span>
+                            <span class="about-org-card__num">06</span>
+                        </div>
+                        <h3 class="about-org-card__title" data-i18n-es="Control y empaque" data-i18n-en="Quality check &amp; packing">Control y empaque</h3>
+                        <p class="about-org-card__desc" data-i18n-es="Verificación de textura y aroma por lote, envasado en tarrinas herméticas y fundas aluminizadas de alta barrera." data-i18n-en="Batch texture and aroma checks, packed in airtight tubs and high-barrier foil pouches.">
+                            Verificación de textura y aroma por lote, envasado en tarrinas herméticas y fundas aluminizadas de alta barrera.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        {# Technical Quality Parameters #}
+        <section id="calidad" class="process-quality" aria-labelledby="quality-heading">
+            <div class="container-fluid px-3 px-xl-4 process-quality__container">
+                <div class="row align-items-end mb-4 mb-lg-5">
+                    <div class="col-lg-7 mb-3 mb-lg-0">
+                        <span class="about-story__eyebrow" data-i18n-es="Parámetros técnicos" data-i18n-en="Technical parameters">Parámetros técnicos</span>
+                        <h2 id="quality-heading" class="about-story__title">
+                            <span data-i18n-es="Estándares medibles en" data-i18n-en="Measurable standards in">Estándares medibles en</span>
+                            <span class="about-story__accent" data-i18n-es="cada lote." data-i18n-en="every batch.">cada lote.</span>
+                        </h2>
+                        <div class="section-rule" aria-hidden="true"></div>
+                    </div>
+                    <div class="col-lg-5">
+                        <p class="process-stages__lead" data-i18n-es="Controlamos variables clave en el centro de acopio para garantizar estabilidad sensorial y física en nuestra pasta de cacao." data-i18n-en="We control key variables at the collection center to guarantee sensory and physical stability in our cocoa paste.">
+                            Controlamos variables clave en el centro de acopio para garantizar estabilidad sensorial y física en nuestra pasta de cacao.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="process-quality__grid">
+                    <article class="process-metric-card">
+                        <span class="process-metric-card__value">5 – 6</span>
+                        <span class="process-metric-card__label" data-i18n-es="Días de fermentación" data-i18n-en="Fermentation days">Días de fermentación</span>
+                        <p class="process-metric-card__desc" data-i18n-es="Volteos periódicos en madera para reducir astringencia y potenciar aroma." data-i18n-en="Periodic turns in wooden boxes to reduce astringency and boost aroma.">
+                            Volteos periódicos en madera para reducir astringencia y potenciar aroma.
+                        </p>
+                    </article>
+
+                    <article class="process-metric-card">
+                        <span class="process-metric-card__value">&lt; 7 %</span>
+                        <span class="process-metric-card__label" data-i18n-es="Humedad final" data-i18n-en="Final moisture">Humedad final</span>
+                        <p class="process-metric-card__desc" data-i18n-es="Secado natural al sol que asegura conservación estable sin hongos." data-i18n-en="Natural sun drying that ensures stable storage without mold.">
+                            Secado natural al sol que asegura conservación estable sin hongos.
+                        </p>
+                    </article>
+
+                    <article class="process-metric-card">
+                        <span class="process-metric-card__value">&gt; 75 %</span>
+                        <span class="process-metric-card__label" data-i18n-es="Índice de fermentación" data-i18n-en="Fermentation index">Índice de fermentación</span>
+                        <p class="process-metric-card__desc" data-i18n-es="Verificado mediante prueba de corte antes del tostado y molienda." data-i18n-en="Verified through cut-test inspection prior to roasting and grinding.">
+                            Verificado mediante prueba de corte antes del tostado y molienda.
+                        </p>
+                    </article>
+
+                    <article class="process-metric-card">
+                        <span class="process-metric-card__value">100 %</span>
+                        <span class="process-metric-card__label" data-i18n-es="Cacao puro de origen" data-i18n-en="Pure origin cocoa">Cacao puro de origen</span>
+                        <p class="process-metric-card__desc" data-i18n-es="Sin azúcares, grasas vegetales ni conservantes añadidos." data-i18n-en="No added sugars, vegetable fats, or preservatives.">
+                            Sin azúcares, grasas vegetales ni conservantes añadidos.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        {# Traceability & Batch Control #}
+        <section id="trazabilidad" class="process-trace" aria-labelledby="trace-heading">
+            <div class="container-fluid px-3 px-xl-4 process-trace__container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0 pr-lg-5">
+                        <span class="about-story__eyebrow" data-i18n-es="Trazabilidad" data-i18n-en="Traceability">Trazabilidad</span>
+                        <h2 id="trace-heading" class="about-story__title">
+                            <span data-i18n-es="Transparencia desde" data-i18n-en="Transparency from">Transparencia desde</span>
+                            <span class="about-story__accent" data-i18n-es="la finca." data-i18n-en="the farm.">la finca.</span>
+                        </h2>
+                        <div class="section-rule" aria-hidden="true"></div>
+                        <p class="process-stages__lead" data-i18n-es="Cada lote procesado en ASOPROCA mantiene un registro claro de origen, fecha de beneficio y resultado de control sensorial." data-i18n-en="Every batch processed at ASOPROCA maintains a clear record of origin, post-harvest date, and sensory check results.">
+                            Cada lote procesado en ASOPROCA mantiene un registro claro de origen, fecha de beneficio y resultado de control sensorial.
+                        </p>
+
+                        <ul class="process-trace__list">
+                            <li class="process-trace__item">
+                                <span class="process-trace__badge">01</span>
+                                <p class="process-trace__text" data-i18n-es="Registro de entrega por socio productor en nuestro centro de acopio de Arenillas." data-i18n-en="Delivery log per member grower at our Arenillas collection center.">
+                                    Registro de entrega por socio productor en nuestro centro de acopio de Arenillas.
+                                </p>
+                            </li>
+                            <li class="process-trace__item">
+                                <span class="process-trace__badge">02</span>
+                                <p class="process-trace__text" data-i18n-es="Seguimiento diario de temperatura y volteos durante la fermentación y el secado." data-i18n-en="Daily tracking of temperature and turns during fermentation and drying.">
+                                    Seguimiento diario de temperatura y volteos durante la fermentación y el secado.
+                                </p>
+                            </li>
+                            <li class="process-trace__item">
+                                <span class="process-trace__badge">03</span>
+                                <p class="process-trace__text" data-i18n-es="Empaque hermético identificado por lote para garantizar frescura hasta el cliente final." data-i18n-en="Batch-labeled airtight packaging to guarantee freshness to the end customer.">
+                                    Empaque hermético identificado por lote para garantizar frescura hasta el cliente final.
+                                </p>
+                            </li>
+                        </ul>
+
+                        <a href="{{ path('app_products') }}" class="btn product-showcase__cta" data-i18n-es="Ver Presentaciones" data-i18n-en="View Formats">Ver Presentaciones</a>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="process-trace__media">
+                            <img
+                                src="{{ asset('images/productos/fichas_01_900x900.webp') }}"
+                                alt="Pasta de cacao pura resultante del proceso artesanal ASOPROCA"
+                                width="900"
+                                height="900"
+                                loading="lazy"
+                                decoding="async"
+                                class="process-trace__img"
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+{% endblock %}
