@@ -7,4 +7,19 @@ import './stimulus_bootstrap.js';
  */
 import './styles/app.css';
 
-console.log('This log comes from assets/app.js - welcome to AssetMapper! 🎉');
+document.addEventListener('contextmenu', (event) => {
+    event.preventDefault();
+});
+
+document.addEventListener('keydown', (event) => {
+    const key = event.key.toLowerCase();
+    const hasModifier = event.ctrlKey || event.metaKey;
+
+    if (
+        event.key === 'F12' ||
+        (hasModifier && event.shiftKey && ['i', 'j', 'c'].includes(key)) ||
+        (hasModifier && key === 'u')
+    ) {
+        event.preventDefault();
+    }
+});
