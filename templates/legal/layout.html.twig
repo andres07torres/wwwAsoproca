@@ -1,0 +1,60 @@
+{% extends 'base.html.twig' %}
+
+{% block og_image %}{{ absolute_url(asset('images/hero-cacao.jpg')) }}{% endblock %}
+
+{% block body %}
+    <main>
+        <section class="about-hero" aria-labelledby="legal-hero-heading">
+            <div class="about-hero__media" aria-hidden="true">
+                <img src="{{ asset('images/hero-cacao.jpg') }}" alt="" width="1200" height="800" fetchpriority="high" decoding="async" class="about-hero__img">
+                <div class="about-hero__scrim"></div>
+            </div>
+
+            <div class="container-fluid px-3 px-xl-4 about-hero__container">
+                <div class="about-hero__body">
+                    <span class="about-hero__eyebrow" data-i18n-es="Información legal" data-i18n-en="Legal information">Información legal</span>
+                    <h1 id="legal-hero-heading" class="about-hero__title">
+                        {% block legal_hero_title %}{% endblock %}
+                    </h1>
+                    <div class="section-rule" aria-hidden="true"></div>
+                    <p class="about-hero__lead">
+                        {% block legal_hero_lead %}{% endblock %}
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="legal-section">
+            <div class="container-fluid px-3 px-xl-4 legal-section__container">
+                <div class="row align-items-start">
+                    <aside class="col-lg-4 mb-4 mb-lg-0">
+                        <nav class="legal-nav" aria-label="Documentos legales">
+                            <span class="legal-nav__title" data-i18n-es="Documentos legales" data-i18n-en="Legal documents">Documentos legales</span>
+                            <ul class="legal-nav__list">
+                                <li>
+                                    <a href="{{ path('app_legal_privacy') }}" class="legal-nav__link {{ app.request.attributes.get('_route') == 'app_legal_privacy' ? 'is-active' : '' }}" data-i18n-es="Política de Privacidad" data-i18n-en="Privacy Policy">Política de Privacidad</a>
+                                </li>
+                                <li>
+                                    <a href="{{ path('app_legal_notice') }}" class="legal-nav__link {{ app.request.attributes.get('_route') == 'app_legal_notice' ? 'is-active' : '' }}" data-i18n-es="Aviso Legal" data-i18n-en="Legal Notice">Aviso Legal</a>
+                                </li>
+                                <li>
+                                    <a href="{{ path('app_legal_terms') }}" class="legal-nav__link {{ app.request.attributes.get('_route') == 'app_legal_terms' ? 'is-active' : '' }}" data-i18n-es="Términos y Condiciones" data-i18n-en="Terms &amp; Conditions">Términos y Condiciones</a>
+                                </li>
+                                <li>
+                                    <a href="{{ path('app_legal_cookies') }}" class="legal-nav__link {{ app.request.attributes.get('_route') == 'app_legal_cookies' ? 'is-active' : '' }}" data-i18n-es="Política de Cookies" data-i18n-en="Cookie Policy">Política de Cookies</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </aside>
+
+                    <div class="col-lg-8">
+                        <article class="legal-doc">
+                            <p class="legal-doc__updated" data-i18n-es="Última actualización: Enero 2027" data-i18n-en="Last updated: January 2027">Última actualización: Enero 2027</p>
+                            {% block legal_content %}{% endblock %}
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+{% endblock %}

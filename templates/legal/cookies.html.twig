@@ -1,0 +1,83 @@
+{% extends 'legal/layout.html.twig' %}
+
+{% block title %}Política de Cookies | ASOPROCA - Asociación de Productores de Cacao de Arenillas{% endblock %}
+{% block meta_description %}Política de Cookies de ASOPROCA: categorías, tabla de cookies técnicas, gestión de consentimiento y derechos del usuario.{% endblock %}
+
+{% block legal_hero_title %}
+    <span data-i18n-es="Política de" data-i18n-en="Cookie">Política de</span>
+    <span class="about-hero__accent" data-i18n-es="cookies." data-i18n-en="policy.">cookies.</span>
+{% endblock %}
+
+{% block legal_hero_lead %}
+    <span data-i18n-es="Información detallada sobre el uso de cookies técnicas, preferencias y cómo gestionar tu consentimiento en asoproca.com." data-i18n-en="Detailed information about technical cookies, preferences, and how to manage your consent on asoproca.com.">
+        Información detallada sobre el uso de cookies técnicas, preferencias y cómo gestionar tu consentimiento en asoproca.com.
+    </span>
+{% endblock %}
+
+{% block legal_content %}
+    <h2 data-i18n-es="1. Introducción" data-i18n-en="1. Introduction">1. Introducción</h2>
+    <p data-i18n-es="Nuestro sitio web, asoproca.com, utiliza cookies y tecnologías de almacenamiento local relacionadas para garantizar un funcionamiento seguro y recordar tus preferencias básicas." data-i18n-en="Our website, asoproca.com, uses cookies and related local storage technologies to ensure secure operation and remember your basic preferences.">
+        Nuestro sitio web, <a href="{{ path('app_home') }}">asoproca.com</a>, utiliza cookies y tecnologías de almacenamiento local relacionadas para garantizar un funcionamiento seguro y recordar tus preferencias básicas.
+    </p>
+
+    <h2 data-i18n-es="2. ¿Qué son las cookies?" data-i18n-en="2. What are cookies?">2. ¿Qué son las cookies?</h2>
+    <p data-i18n-es="Una cookie es un pequeño archivo que se envía junto con las páginas de este sitio y que tu navegador almacena en el disco duro de tu ordenador o dispositivo móvil para recuperar información en visitas posteriores." data-i18n-en="A cookie is a small file sent along with pages of this site and stored by your browser on your computer or mobile device to retrieve information on subsequent visits.">
+        Una cookie es un pequeño archivo que se envía junto con las páginas de este sitio y que tu navegador almacena en el disco duro de tu ordenador o dispositivo móvil para recuperar información en visitas posteriores.
+    </p>
+
+    <h2 data-i18n-es="3. Categorías de cookies" data-i18n-en="3. Cookie categories">3. Categorías de cookies</h2>
+    <p data-i18n-es="3.1 Cookies técnicas o funcionales: son estrictamente necesarias para el funcionamiento del sitio web y la seguridad de los formularios. Pueden utilizarse sin consentimiento previo." data-i18n-en="3.1 Technical or functional cookies: strictly necessary for website operation and form security. They may be placed without prior consent.">
+        <strong>3.1 Cookies técnicas o funcionales:</strong> son estrictamente necesarias para el funcionamiento del sitio web y la seguridad de los formularios. Pueden utilizarse sin consentimiento previo.
+    </p>
+    <p data-i18n-es="3.2 Cookies de preferencias: permiten recordar configuraciones elegidas por el usuario, como el idioma de navegación (ES / EN)." data-i18n-en="3.2 Preference cookies: allow remembering user-selected settings, such as browsing language (ES / EN).">
+        <strong>3.2 Cookies de preferencias:</strong> permiten recordar configuraciones elegidas por el usuario, como el idioma de navegación (ES / EN).
+    </p>
+    <p data-i18n-es="3.3 Cookies estadísticas y de marketing: ASOPROCA no utiliza actualmente cookies publicitarias ni rastreadores de terceros." data-i18n-en="3.3 Statistics and marketing cookies: ASOPROCA currently does not use advertising cookies or third-party trackers.">
+        <strong>3.3 Cookies estadísticas y de marketing:</strong> ASOPROCA no utiliza actualmente cookies publicitarias ni rastreadores de terceros.
+    </p>
+
+    <h2 data-i18n-es="4. Cookies y almacenamiento utilizado" data-i18n-en="4. Cookies and storage used">4. Cookies y almacenamiento utilizado</h2>
+    <div class="table-responsive">
+        <table class="legal-table">
+            <thead>
+                <tr>
+                    <th data-i18n-es="Nombre" data-i18n-en="Name">Nombre</th>
+                    <th data-i18n-es="Caducidad" data-i18n-en="Expiration">Caducidad</th>
+                    <th data-i18n-es="Función" data-i18n-en="Purpose">Función</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><code>asoproca_cookie_consent</code></td>
+                    <td data-i18n-es="Persistente (localStorage)" data-i18n-en="Persistent (localStorage)">Persistente (localStorage)</td>
+                    <td data-i18n-es="Guarda tus preferencias de consentimiento de cookies." data-i18n-en="Stores your cookie consent preferences.">Guarda tus preferencias de consentimiento de cookies.</td>
+                </tr>
+                <tr>
+                    <td><code>asoproca_lang</code></td>
+                    <td data-i18n-es="Persistente (localStorage)" data-i18n-en="Persistent (localStorage)">Persistente (localStorage)</td>
+                    <td data-i18n-es="Recuerda el idioma seleccionado (ES / EN)." data-i18n-en="Remembers the selected language (ES / EN).">Recuerda el idioma seleccionado (ES / EN).</td>
+                </tr>
+                <tr>
+                    <td><code>PHPSESSID</code></td>
+                    <td data-i18n-es="Sesión" data-i18n-en="Session">Sesión</td>
+                    <td data-i18n-es="Mantiene la seguridad y envío del formulario de contacto." data-i18n-en="Maintains contact form security and submission.">Mantiene la seguridad y envío del formulario de contacto.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 data-i18n-es="5. Administra tus ajustes de consentimiento" data-i18n-en="5. Manage your consent settings">5. Administra tus ajustes de consentimiento</h2>
+    <p data-i18n-es="Cuando visitas nuestro sitio web por primera vez, mostramos una ventana emergente para configurar tus preferencias. Puedes modificar o retirar tu consentimiento en cualquier momento usando el botón inferior «Gestionar consentimiento»." data-i18n-en="When you visit our website for the first time, we display a popup to configure your preferences. You can change or withdraw your consent anytime using the «Manage consent» button at the bottom.">
+        Cuando visitas nuestro sitio web por primera vez, mostramos una ventana emergente para configurar tus preferencias. Puedes modificar o retirar tu consentimiento en cualquier momento usando el botón inferior «Gestionar consentimiento».
+    </p>
+
+    <h2 data-i18n-es="6. Activación, desactivación y eliminación" data-i18n-en="6. Enabling, disabling, and deleting">6. Activación, desactivación y eliminación</h2>
+    <p data-i18n-es="Puedes utilizar tu navegador de Internet para eliminar cookies de forma automática o manual, o configurar que no se coloquen ciertas cookies. Ten en cuenta que si deshabilitas todas las cookies, es posible que algunas funciones del sitio no respondan correctamente." data-i18n-en="You can use your web browser to delete cookies automatically or manually, or block specific cookies. Please note that disabling all cookies may affect some site features.">
+        Puedes utilizar tu navegador de Internet para eliminar cookies de forma automática o manual, o configurar que no se coloquen ciertas cookies. Ten en cuenta que si deshabilitas todas las cookies, es posible que algunas funciones del sitio no respondan correctamente.
+    </p>
+
+    <h2 data-i18n-es="7. Datos de contacto" data-i18n-en="7. Contact details">7. Datos de contacto</h2>
+    <p data-i18n-es="Para preguntas o comentarios sobre nuestra Política de Cookies, contáctanos: ASOPROCA · Arenillas, El Oro, Ecuador · contacto@asoproca.com." data-i18n-en="For questions or comments about our Cookie Policy, contact us: ASOPROCA · Arenillas, El Oro, Ecuador · contacto@asoproca.com.">
+        Para preguntas o comentarios sobre nuestra Política de Cookies, contáctanos: <strong>ASOPROCA</strong> · Arenillas, El Oro, Ecuador · <a href="mailto:contacto@asoproca.com">contacto@asoproca.com</a>.
+    </p>
+{% endblock %}

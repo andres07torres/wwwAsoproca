@@ -1,0 +1,141 @@
+<div data-controller="cookie-consent">
+    <aside
+        id="cookie-consent-dialog"
+        class="cookie-banner"
+        role="dialog"
+        aria-labelledby="cookie-banner-title"
+        aria-describedby="cookie-banner-desc"
+        data-cookie-consent-target="dialog"
+        hidden
+    >
+        <div class="cookie-banner__header">
+            <div class="cookie-banner__brand">
+                <img src="{{ asset('images/logos/asoproca_128x128.webp') }}" alt="" width="28" height="28" class="cookie-banner__logo" aria-hidden="true">
+                <h2 id="cookie-banner-title" class="cookie-banner__title" data-i18n-es="Gestionar consentimiento" data-i18n-en="Manage consent">Gestionar consentimiento</h2>
+            </div>
+            <button
+                type="button"
+                class="cookie-banner__close"
+                aria-label="Cerrar"
+                data-action="click->cookie-consent#denyAll"
+            >&times;</button>
+        </div>
+
+        <p id="cookie-banner-desc" class="cookie-banner__text" data-i18n-es="Para ofrecer las mejores experiencias, utilizamos tecnologías como las cookies para almacenar o acceder a la información del dispositivo. No consentir o retirar el consentimiento puede afectar a ciertas funciones." data-i18n-en="To provide the best experiences, we use technologies like cookies to store or access device information. Not consenting or withdrawing consent may affect certain features.">
+            Para ofrecer las mejores experiencias, utilizamos tecnologías como las cookies para almacenar o acceder a la información del dispositivo. No consentir o retirar el consentimiento puede afectar a ciertas funciones.
+        </p>
+
+        <div class="cookie-categories" data-cookie-consent-target="categories" hidden>
+            <details class="cookie-category">
+                <summary class="cookie-category__summary">
+                    <span class="cookie-category__name" data-i18n-es="Funcional" data-i18n-en="Functional">Funcional</span>
+                    <span class="cookie-category__controls">
+                        <span class="cookie-category__always" data-i18n-es="Siempre activo" data-i18n-en="Always active">Siempre activo</span>
+                        <svg class="cookie-category__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </span>
+                </summary>
+                <p class="cookie-category__desc" data-i18n-es="El almacenamiento técnico es estrictamente necesario para permitir el uso del sitio y la seguridad en formularios." data-i18n-en="Technical storage is strictly necessary to enable site usage and form security.">
+                    El almacenamiento técnico es estrictamente necesario para permitir el uso del sitio y la seguridad en formularios.
+                </p>
+            </details>
+
+            <details class="cookie-category">
+                <summary class="cookie-category__summary">
+                    <span class="cookie-category__name" data-i18n-es="Preferencias" data-i18n-en="Preferences">Preferencias</span>
+                    <span class="cookie-category__controls">
+                        <label class="cookie-switch" onclick="event.stopPropagation()">
+                            <input type="checkbox" checked data-cookie-consent-target="prefCheckbox" aria-label="Preferencias">
+                            <span class="cookie-switch__slider"></span>
+                        </label>
+                        <svg class="cookie-category__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </span>
+                </summary>
+                <p class="cookie-category__desc" data-i18n-es="Permite recordar preferencias como el idioma seleccionado (ES / EN)." data-i18n-en="Allows remembering preferences such as your selected language (ES / EN).">
+                    Permite recordar preferencias como el idioma seleccionado (ES / EN).
+                </p>
+            </details>
+
+            <details class="cookie-category">
+                <summary class="cookie-category__summary">
+                    <span class="cookie-category__name" data-i18n-es="Estadísticas" data-i18n-en="Statistics">Estadísticas</span>
+                    <span class="cookie-category__controls">
+                        <label class="cookie-switch" onclick="event.stopPropagation()">
+                            <input type="checkbox" data-cookie-consent-target="statsCheckbox" aria-label="Estadísticas">
+                            <span class="cookie-switch__slider"></span>
+                        </label>
+                        <svg class="cookie-category__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </span>
+                </summary>
+                <p class="cookie-category__desc" data-i18n-es="Almacenamiento utilizado exclusivamente con fines estadísticos anónimos." data-i18n-en="Storage used exclusively for anonymous statistical purposes.">
+                    Almacenamiento utilizado exclusivamente con fines estadísticos anónimos.
+                </p>
+            </details>
+
+            <details class="cookie-category">
+                <summary class="cookie-category__summary">
+                    <span class="cookie-category__name" data-i18n-es="Marketing" data-i18n-en="Marketing">Marketing</span>
+                    <span class="cookie-category__controls">
+                        <label class="cookie-switch" onclick="event.stopPropagation()">
+                            <input type="checkbox" data-cookie-consent-target="marketingCheckbox" aria-label="Marketing">
+                            <span class="cookie-switch__slider"></span>
+                        </label>
+                        <svg class="cookie-category__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </span>
+                </summary>
+                <p class="cookie-category__desc" data-i18n-es="Actualmente ASOPROCA no utiliza cookies publicitarias ni perfiles comerciales de terceros." data-i18n-en="ASOPROCA currently does not use third-party advertising or tracking cookies.">
+                    Actualmente ASOPROCA no utiliza cookies publicitarias ni perfiles comerciales de terceros.
+                </p>
+            </details>
+        </div>
+
+        <div class="cookie-banner__actions">
+            <button
+                type="button"
+                class="btn cookie-banner__btn cookie-banner__btn--primary"
+                data-action="click->cookie-consent#acceptAll"
+                data-i18n-es="Aceptar"
+                data-i18n-en="Accept"
+            >Aceptar</button>
+            <button
+                type="button"
+                class="btn cookie-banner__btn cookie-banner__btn--secondary"
+                data-action="click->cookie-consent#denyAll"
+                data-i18n-es="Denegar"
+                data-i18n-en="Deny"
+            >Denegar</button>
+            <button
+                type="button"
+                class="btn cookie-banner__btn cookie-banner__btn--outline"
+                data-cookie-consent-target="viewBtn"
+                data-action="click->cookie-consent#togglePreferences"
+                data-i18n-es="Ver preferencias"
+                data-i18n-en="View preferences"
+            >Ver preferencias</button>
+            <button
+                type="button"
+                class="btn cookie-banner__btn cookie-banner__btn--outline"
+                data-cookie-consent-target="saveBtn"
+                data-action="click->cookie-consent#savePreferences"
+                data-i18n-es="Guardar preferencias"
+                data-i18n-en="Save preferences"
+                hidden
+            >Guardar preferencias</button>
+        </div>
+
+        <div class="cookie-banner__footer">
+            <a href="{{ path('app_legal_cookies') }}" class="cookie-banner__link" data-i18n-es="Política de Cookies" data-i18n-en="Cookie Policy">Política de Cookies</a>
+        </div>
+    </aside>
+
+    <button
+        type="button"
+        class="cookie-manage-pill"
+        aria-haspopup="dialog"
+        aria-controls="cookie-consent-dialog"
+        data-cookie-consent-target="manageButton"
+        data-action="click->cookie-consent#open"
+        data-i18n-es="Gestionar consentimiento"
+        data-i18n-en="Manage consent"
+        hidden
+    >Gestionar consentimiento</button>
+</div>
