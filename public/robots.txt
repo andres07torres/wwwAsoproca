@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asoproca.com/sitemap.xml

@@ -3,14 +3,45 @@
 	<head>
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<title>
-			{% block title %}ASOPROCA - Asociación de Productores de Cacao de Arenillas
-			{% endblock %}
-		</title>
+		<title>{% block title %}ASOPROCA - Asociación de Productores de Cacao de Arenillas{% endblock %}</title>
+		<meta name="description" content="{% block meta_description %}ASOPROCA reúne a productores de cacao fino de aroma en Arenillas, El Oro, Ecuador. Elaboramos pasta de cacao 100% pura con trazabilidad y comercio justo.{% endblock %}">
+		<meta name="robots" content="index, follow">
+		<link rel="canonical" href="{{ app.request.schemeAndHttpHost ~ app.request.pathInfo }}">
+
+		{# Open Graph & Twitter Card #}
+		<meta property="og:type" content="website">
+		<meta property="og:site_name" content="ASOPROCA">
+		<meta property="og:locale" content="es_EC">
+		<meta property="og:title" content="{{ block('title')|trim }}">
+		<meta property="og:description" content="{{ block('meta_description')|trim }}">
+		<meta property="og:url" content="{{ app.request.schemeAndHttpHost ~ app.request.pathInfo }}">
+		<meta property="og:image" content="{% block og_image %}{{ absolute_url(asset('images/logos/asoproca_1024x1024.webp')) }}{% endblock %}">
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:title" content="{{ block('title')|trim }}">
+		<meta name="twitter:description" content="{{ block('meta_description')|trim }}">
+		<meta name="twitter:image" content="{{ block('og_image')|trim }}">
+
 		<link rel="icon" type="image/webp" sizes="16x16" href="{{ asset('images/logos/icono_escudo_16x16.webp') }}">
 		<link rel="icon" type="image/webp" sizes="32x32" href="{{ asset('images/logos/icono_escudo_32x32.webp') }}">
 		<link rel="icon" type="image/webp" sizes="48x48" href="{{ asset('images/logos/icono_escudo_48x48.webp') }}">
 		<link rel="apple-touch-icon" sizes="180x180" href="{{ asset('images/logos/asoproca_180x180.webp') }}">
+
+		<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "Organization",
+			"name": "ASOPROCA - Asociación de Productores de Cacao de Arenillas",
+			"url": "{{ app.request.schemeAndHttpHost }}",
+			"logo": "{{ absolute_url(asset('images/logos/asoproca_1024x1024.webp')) }}",
+			"email": "contacto@asoproca.com",
+			"address": {
+				"@type": "PostalAddress",
+				"addressLocality": "Arenillas",
+				"addressRegion": "El Oro",
+				"addressCountry": "EC"
+			}
+		}
+		</script>
 		{% block stylesheets %}
 			<link rel="stylesheet" href="{{ asset('vendor/bootstrap/css/bootstrap.min.css') }}">
 			{{ vite_entry_link_tags('app') }}
