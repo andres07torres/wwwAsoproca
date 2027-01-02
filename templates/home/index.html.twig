@@ -99,7 +99,10 @@
 				{# Slide 3 #}
 				<article class="hero-carousel__slide" data-hero-carousel-target="slide" aria-hidden="true">
 					<div class="hero-carousel__media">
-						<img src="{{ asset('images/hero-productores.jpg') }}" alt="Productores cacaoteros de ASOPROCA cosechando en Arenillas" width="1200" height="800" decoding="async" class="hero-carousel__img">
+						<picture>
+							<source media="(max-width: 767px)" srcset="{{ asset('images/hero-nosotros-movil.webp') }}">
+							<img src="{{ asset('images/hero-nosotros.webp') }}" alt="Productores cacaoteros de ASOPROCA cosechando en Arenillas" width="1600" height="600" decoding="async" class="hero-carousel__img">
+						</picture>
 						<div class="hero-carousel__scrim" aria-hidden="true"></div>
 					</div>
 
@@ -199,7 +202,7 @@
 				<div class="row align-items-stretch">
 					<div class="col-lg-7 mb-4 mb-lg-0">
 						<figure class="about-media mb-0">
-							<img src="{{ asset('images/hero-productores.jpg') }}" alt="Productores cacaoteros de ASOPROCA en plantación" width="1200" height="800" loading="lazy" decoding="async" class="about-media__img">
+							<img src="{{ asset('images/productores-plantacion.webp') }}" alt="Productores cacaoteros de ASOPROCA en plantación" width="1200" height="750" loading="lazy" decoding="async" class="about-media__img">
 							<figcaption class="about-media__caption" data-i18n-es="&ldquo;Nuestro compromiso es con la tierra y con las familias que hacen posible el mejor cacao del mundo.&rdquo;" data-i18n-en="&ldquo;Our commitment is to the land and to the families who make the world's finest cocoa possible.&rdquo;">&ldquo;Nuestro compromiso es con la tierra y con las familias que hacen posible el mejor cacao del mundo.&rdquo;</figcaption>
 						</figure>
 					</div>
@@ -330,10 +333,10 @@
 						<div class="essence-stack">
 							<figure class="essence-card essence-card--wide mb-0">
 								<img
-									src="{{ asset('images/hero-productores.jpg') }}"
+									src="{{ asset('images/productores-comunidad.webp') }}"
 									alt="Familias productoras de ASOPROCA en plantación agroforestal"
 									width="1200"
-									height="800"
+									height="750"
 									loading="lazy"
 									decoding="async"
 									class="essence-card__img"
